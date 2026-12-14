@@ -1,0 +1,50 @@
+@font-face{font-family:EpManrope;src:url('/assets/evidence-thread/manrope-regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:EpManrope;src:url('/assets/evidence-thread/manrope-medium.ttf') format('truetype');font-weight:500;font-display:swap}
+@font-face{font-family:EpManrope;src:url('/assets/evidence-thread/manrope-semibold.ttf') format('truetype');font-weight:600;font-display:swap}
+.ep-public{--ep-canvas:#f6f5f1;--ep-ink:#202c2c;--ep-muted:#59665f;--ep-teal:#146c60;--ep-border:#d9ded8;background:var(--ep-canvas);color:var(--ep-ink);font:400 14px/22px EpManrope,Manrope,sans-serif;min-height:100vh}
+.ep-public *{box-sizing:border-box}
+.ep-public :is(h1,h2,p){margin:0;color:inherit}
+.ep-public a{text-decoration:none;color:inherit}
+.ep-public :is(a,button):focus-visible,.ep-public h2:focus-visible{outline:2px solid var(--ep-teal);outline-offset:4px}
+.ep-header{max-width:1440px;margin:auto;height:104px;padding:30px 72px;display:flex;align-items:center;justify-content:space-between}
+.ep-brand{display:flex;align-items:center;gap:8px;font-size:18px;font-weight:600;line-height:26px;min-height:44px}
+.ep-brand-icon{width:22px;height:22px;display:grid;place-items:center}
+.ep-brand-icon img{width:19.6px;height:14.6px}
+.ep-header nav{display:flex;gap:24px;align-items:center}
+.ep-explore{font-size:13px;font-weight:600;min-height:44px;display:flex;align-items:center;width:160px;color:var(--ep-muted)!important}
+.ep-public .ep-button{display:inline-flex;align-items:center;justify-content:center;width:176px;min-height:44px;padding:11px 12px;border:1px solid var(--ep-border);border-radius:8px;background:#fff;font:600 13px/20px EpManrope,sans-serif;transition:background-color 120ms,border-color 120ms;white-space:nowrap}
+.ep-public .ep-button--primary{background:var(--ep-teal);border-color:var(--ep-teal);color:#fff}
+.ep-public .ep-button--primary:hover{background:#0e544b;border-color:#0e544b}
+.ep-public .ep-button--secondary:hover{background:#ecefe9}
+.ep-public .ep-button:active{transform:translateY(1px)}
+.ep-scene-inner{max-width:1440px;min-height:700px;margin:auto;padding:64px 72px;display:grid;grid-template-columns:minmax(0,560fr) minmax(0,696fr);column-gap:40px;grid-template-rows:auto;align-content:center;align-items:center}
+.ep-narrative{grid-column:1;display:flex;flex-direction:column;gap:24px}
+.ep-copy{display:flex;flex-direction:column;gap:24px;align-self:stretch}
+.ep-public .ep-eyebrow{text-transform:uppercase;font-size:12px;line-height:18px;font-weight:500;color:var(--ep-teal)}
+.ep-public h1{font-size:64px;line-height:72px;font-weight:500;white-space:pre-line;letter-spacing:0}
+.ep-public .ep-copy h2{font-size:42px;line-height:50px;font-weight:500;white-space:pre-line;letter-spacing:0}
+.ep-public .ep-description{max-width:480px;color:var(--ep-muted);font-size:18px;line-height:26px;font-weight:600}
+.ep-art{grid-column:2;grid-row:1;width:100%;max-width:620px;aspect-ratio:620/480;align-self:center;justify-self:center;position:relative;pointer-events:none}
+.ep-art-drawing{width:620px;height:480px;position:absolute;left:0;top:0;transform:scale(var(--ep-art-scale,1));transform-origin:top left}
+.ep-art-idle{width:620px;height:480px;transform-origin:center}
+.ep-scene--0 .ep-art-idle{animation:ep-drift 12s ease-in-out infinite alternate;animation-play-state:paused}
+.ep-public[data-hero-visible=true]:not([data-scrolling=true]):not([data-paused=true]):not([data-reduced=true]):not([data-hidden=true]) .ep-scene--0 .ep-art-idle{animation-play-state:running}
+@keyframes ep-drift{from{transform:translateY(-2px) rotate(-.4deg)}to{transform:translateY(2px) rotate(.4deg)}}
+.ep-scene-end{display:flex;flex-direction:column;gap:24px}
+.ep-actions{display:flex;gap:16px}
+.ep-public .ep-note{max-width:510px;color:var(--ep-teal);font-size:12px;line-height:18px;font-weight:500}
+.ep-scene--0 .ep-scene-inner{min-height:744px}
+.ep-scene--4 .ep-scene-inner{min-height:640px}
+.ep-scene--3{background:#fff}
+.ep-scene--0 .ep-note,.ep-scene--4 .ep-note{color:var(--ep-muted)}
+.ep-footer{padding:32px max(72px,calc((100% - 1296px)/2));background:#fff;display:flex;flex-direction:column;gap:20px;min-height:210px}
+.ep-public .ep-footer h2{font-size:18px;font-weight:600;line-height:26px}
+.ep-public .ep-footer>p{max-width:900px;color:var(--ep-muted)}
+.ep-public .ep-footer .ep-footer-signature{font-size:12px;line-height:18px;color:var(--ep-teal)}
+.ep-motion-control{position:static;width:fit-content;background:var(--ep-canvas);color:var(--ep-muted);font:500 12px/18px EpManrope,sans-serif;border:1px solid var(--ep-border);border-radius:8px;min-height:44px;padding:10px 16px;cursor:pointer}
+.ep-motion-control:disabled{cursor:default}
+.ep-skip{position:fixed;top:8px;left:24px;z-index:20;background:#fff;padding:12px;transform:translateY(-150%)}
+.ep-skip:focus{transform:none}
+@media(min-width:768px) and (max-width:1199px){.ep-header{padding-inline:32px}.ep-scene-inner{padding-inline:32px;column-gap:24px}.ep-public h1{font-size:50px;line-height:58px}.ep-public .ep-copy h2{font-size:34px;line-height:42px}.ep-public .ep-description{font-size:16px;line-height:24px}.ep-actions{flex-wrap:wrap}.ep-footer{padding-inline:32px}}
+@media(max-width:767px){.ep-header{height:80px;padding:18px 24px}.ep-header .ep-explore{display:none}.ep-header .ep-button{width:110px}.ep-scene-inner{padding:40px 24px;display:flex;flex-direction:column;gap:24px;min-height:810px}.ep-copy{gap:24px;align-self:stretch}.ep-public h1{font-size:42px;line-height:50px;white-space:normal}.ep-public .ep-copy h2{font-size:24px;line-height:32px;font-weight:600;white-space:normal}.ep-public .ep-description{font-size:14px;line-height:22px;font-weight:400}.ep-art{flex-shrink:0;align-self:center}.ep-scene-end{padding:0;width:100%;gap:24px}.ep-scene--0 .ep-scene-inner{min-height:908px}.ep-scene--4 .ep-scene-inner{min-height:800px}.ep-actions{flex-direction:column}.ep-actions .ep-button{width:100%}.ep-scene--0 .ep-actions .ep-button--secondary{display:none}.ep-footer{padding:32px 24px 100px;min-height:300px}.ep-narrative{display:contents}.ep-copy{order:0}.ep-art{order:1}.ep-scene-end{order:2}}
+@media(prefers-reduced-motion:reduce){.ep-public *, .ep-public *::before,.ep-public *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

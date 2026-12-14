@@ -1,0 +1,21 @@
+.demo-layout {
+  --demo-indicator-height: 32px;
+  padding-top: var(--demo-indicator-height);
+}
+.demo-indicator {
+  position: fixed;
+  z-index: 50;
+  inset: 0 0 auto;
+  min-height: var(--demo-indicator-height);
+  display: grid;
+  place-items: center;
+  padding: 6px 12px;
+  border-bottom: 1px solid #a5c6b8;
+  background: #e8f2ed;
+  color: #194b42;
+  font: 600 12px/18px EpManrope, sans-serif;
+  text-align: center;
+}
+.demo-layout :is(.ed-sidebar, .iw-sidebar) { top: var(--demo-indicator-height); }
+.demo-layout .ed-sidebar { height: calc(100dvh - var(--demo-indicator-height)); }
+.demo-layout :is(.ed-skip, .ep-skip) { top: calc(var(--demo-indicator-height) + 8px); }

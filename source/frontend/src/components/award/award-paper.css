@@ -1,0 +1,38 @@
+.ap-dialog {
+  width:min(840px,calc(100vw - 24px)); max-height:calc(100dvh - 24px); padding:1.2rem;
+  background:#fff; color:#202c2c; border:1px solid #d9ded8; border-radius:14px;
+  box-shadow:0 12px 42px #131e1c30;
+}
+.ap-dialog::backdrop { background:#202c2c70; }
+.ap-heading, .ap-prepare { display:flex; align-items:flex-start; justify-content:space-between; flex-wrap:wrap; gap:.7rem; }
+.ap-heading h2, .ap-heading p { margin:.1rem 0; }
+.ap-heading p, .ap-facts dt, .ap-prepare p { color:#4d625c; font-size:.85rem; }
+.ap-dialog h3 { font-size:1rem; margin:.9rem 0 .55rem; }
+.ap-facts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.65rem; margin:.85rem 0; }
+.ap-facts > div, .ap-prepare, .ap-confirm { border:1px solid #d9ded8; border-radius:9px; padding:.65rem; background:#f6f5f1; }
+.ap-facts dd { margin:.2rem 0 0; font-weight:750; }
+.ap-prepare label { display:grid; min-width:0; gap:.25rem; font-size:.85rem; }
+.ap-prepare input { max-width:100%; }
+.ap-prepare p { margin:0; flex-basis:100%; }
+.ap-confirm p { margin:0 0 .55rem; }
+.ap-confirm button { margin-right:.4rem; }
+.ap-dialog button.ap-primary { background:#146c60; color:#fff; }
+.ap-dialog button:disabled { opacity:.6; cursor:not-allowed; }
+.ap-dialog :focus-visible { outline:2px solid #146c60; outline-offset:2px; }
+.ap-table { width:100%; margin:.5rem 0; table-layout:auto; font-size:.85rem; }
+.ap-table td { overflow-wrap:anywhere; }
+.ap-table ul { color:#873126; margin:0; padding-inline-start:1rem; }
+.ap-table small { display:block; color:#4b625a; }
+.ap-error, .ap-notice { background:#faefec; color:#873126; padding:.6rem .75rem; border-radius:8px; }
+.ap-notice { background:#edf5f0; color:#205c50; }
+.ap-provenance { display:grid; grid-template-columns:minmax(85px,max-content) minmax(0,1fr); gap:.2rem .65rem; font-size:.85rem; }
+.ap-provenance dd { margin:0; overflow-wrap:anywhere; }
+@media(max-width:640px) {
+  .ap-dialog { padding:.85rem; }
+  .ap-facts { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .ap-table thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .ap-table, .ap-table tbody, .ap-table tr { display:block; }
+  .ap-table tr { border:1px solid #d9ded8; border-radius:8px; margin:.42rem 0; }
+  .ap-table td { display:grid; grid-template-columns:minmax(82px,30%) minmax(0,1fr); gap:.45rem; padding:.36rem .52rem; border:0; }
+  .ap-table td::before { content:attr(data-label); color:#4b625a; font-weight:700; }
+}

@@ -1,0 +1,33 @@
+.aw-support { margin: 0 0 1rem; scroll-margin-top: 1rem; }
+.aw-support-heading, .aw-support-actions, .aw-support-dialog header, .aw-support-dialog footer {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .65rem;
+}
+.aw-support-heading h2 { margin: 0; }
+.aw-support-heading p { margin: .3rem 0 0; }
+.aw-support-actions .ed-button, .aw-support-dialog .ed-button { white-space: normal; }
+.ed-button.aw-support-primary { background: #146c60; border-color: #146c60; color: white; }
+.aw-support-dialog .ed-button.aw-support-primary:not(:disabled):hover { background: #10564d; border-color: #10564d; }
+.aw-summary-results { margin-top: .8rem; border-top: 1px solid #d9ded8; padding-top: .8rem; }
+.aw-summary-results p { margin: .45rem 0; }
+.aw-summary-results ul { margin: .5rem 0; padding-left: 1.35rem; }
+.aw-summary-results details { border-top: 1px solid #d9ded8; margin-top: .65rem; padding-top: .55rem; }
+.aw-summary-results summary { cursor: pointer; color: #146c60; font-weight: 700; }
+.aw-support-muted { color: #465857; }
+.aw-support-tag { display: inline-block; padding: .2rem .55rem; border-radius: .35rem; color: #154e46; background: #e4efea; font-size: .78rem; font-weight: 700; }
+.aw-support-dialog { color: #202c2c; font: inherit; padding: 1.25rem; max-width: min(35rem, calc(100vw - 2rem)); width: 100%; max-height: calc(100dvh - 2rem); border: 1px solid #d9ded8; border-radius: .85rem; background: #fff; box-shadow: 0 12px 50px #202c2c38; }
+.aw-support-dialog::backdrop { background: #202c2c80; }
+.aw-support-dialog h2 { margin: 0 0 .25rem; }
+.aw-support-dialog p { margin: .5rem 0; }
+.aw-support-dialog label { display: block; margin: .7rem 0 .35rem; font-weight: 700; }
+.aw-support-dialog textarea { width: 100%; box-sizing: border-box; padding: .75rem; font: inherit; border: 1px solid #9caea6; border-radius: .45rem; resize: vertical; }
+.aw-support-dialog footer { margin-top: .9rem; justify-content: flex-end; }
+.aw-support-dialog button:focus-visible, .aw-inbox button:focus-visible { outline: 2px solid #146c60; outline-offset: 2px; }
+.aw-inbox h2 { margin: 0; }
+.aw-inbox-list { list-style: none; margin: .75rem 0 0; padding: 0; }
+.aw-inbox-list li { border-top: 1px solid #d9ded8; }
+.aw-inbox-list li > button { width: 100%; display: grid; grid-template-columns: 1fr auto; gap: .25rem .5rem; border: none; background: none; padding: .65rem .15rem; text-align: left; font: inherit; color: #202c2c; cursor: pointer; }
+.aw-inbox-list li > button span:first-of-type { grid-row: 2; color: #465857; }
+.aw-inbox-list li > button span:last-of-type { color: #146c60; font-size: .8rem; }
+.aw-inbox-open { background: #f6f5f1; padding: .75rem; margin-bottom: .5rem; border-radius: .4rem; }
+.aw-inbox-open time { color: #465857; font-size: .8rem; }
+.aw-message-body { white-space: pre-wrap; overflow-wrap: anywhere; }

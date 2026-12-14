@@ -1,0 +1,21 @@
+.am-management > header,.am-history > div:first-child { display:flex; align-items:flex-start; justify-content:space-between; gap:.7rem; flex-wrap:wrap; }
+.am-management h2,.am-history h2 { margin:0; }
+.am-management header p,.am-history p { margin:.25rem 0; }
+.am-history dl { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:.6rem; margin:.65rem 0; }
+.am-history dl div { background:#f6f5f1; border:1px solid #d9ded8; border-radius:8px; padding:.55rem; }
+.am-history dt,.am-timeline small,.am-pending small { color:#536661; font-size:.8rem; }
+.am-history dd { margin:.2rem 0 0; font-weight:750; }
+.am-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.55rem; margin:.65rem 0; }
+.am-timeline { padding:0; margin:.5rem 0 0; list-style:none; }
+.am-timeline li { border-top:1px solid #d9ded8; padding:.55rem 0; overflow-wrap:anywhere; }
+.am-entry { display:flex; align-items:baseline; gap:.3rem .7rem; flex-wrap:wrap; }
+.am-timeline p,.am-confirm p { margin:.3rem 0; white-space:pre-wrap; overflow-wrap:anywhere; }
+.am-dialog .am-fields { display:grid; gap:.65rem; margin:.65rem 0; }
+.am-dialog .am-fields[hidden] { display:none; }
+.am-fields label { display:grid; gap:.24rem; }
+.am-fields select,.am-fields textarea,.am-fields input { min-width:0; width:100%; padding:.45rem; font:inherit; border:1px solid #aebeb7; border-radius:6px; background:#fff; color:#202c2c; }
+.am-fields button { justify-self:start; }
+.am-confirm { padding:.65rem; margin:.55rem 0; border:1px solid #d9ded8; border-radius:8px; background:#f6f5f1; }
+.am-confirm button { margin:.25rem .4rem .2rem 0; }
+.am-error { color:#873126; }
+.am-pending li { display:flex; gap:.4rem; flex-wrap:wrap; justify-content:space-between; }

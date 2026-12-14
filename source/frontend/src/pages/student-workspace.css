@@ -1,0 +1,104 @@
+.sw-workspace {
+  --sw-ink: #192b29;
+  --sw-muted: #4d6260;
+  --sw-teal: #165f55;
+  --sw-line: #dcded3;
+  color: var(--sw-ink);
+  font-family: Manrope, system-ui, sans-serif;
+  width: 100%;
+  max-width: 1360px;
+  margin-inline: auto;
+  container-type: inline-size;
+}
+.sw-workspace :where(h1, h2, p, ul, dl, dd) { margin: 0; }
+.sw-workspace :where(ul) { list-style: none; padding: 0; }
+.sw-workspace :where(a, input):focus-visible { outline: 2px solid var(--sw-teal); outline-offset: 4px; }
+.sw-workspace h1 { font-size: clamp(2rem, 4vw, 3.65rem); letter-spacing: -.055em; line-height: 1.07; overflow-wrap: anywhere; }
+.sw-workspace h2 { font-size: 1.3rem; line-height: 1.2; letter-spacing: -.035em; }
+.sw-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 15rem);
+  align-items: end;
+  gap: 1.65rem;
+  padding: clamp(1.35rem, 4vw, 3.45rem);
+  background: #f0eee3;
+  border: 1px solid #e5e1d2;
+  border-radius: 1.4rem;
+}
+.sw-kicker { color: var(--sw-teal); font-size: .77rem; font-weight: 800; letter-spacing: .055em; margin-bottom: .8rem !important; }
+.sw-kicker span { margin-inline: .32em; opacity: .7; }
+.sw-hero h1 + p { color: var(--sw-muted); margin-top: .8rem; max-width: 52ch; line-height: 1.55; }
+.sw-term { display: grid; gap: .3rem; padding: .7rem 0 .7rem 1.1rem; border-left: 2px solid #7b9b8e; overflow-wrap: anywhere; }
+.sw-term span { color: var(--sw-muted); font-size: .78rem; }
+.sw-term li { font-weight: 800; }
+.sw-layout { display: grid; grid-template-columns: minmax(0, 1.95fr) minmax(0, 1fr); margin-top: clamp(1.25rem, 3vw, 2.5rem); gap: clamp(1rem, 2.5vw, 2.15rem); }
+.sw-primary, .sw-secondary { display: grid; align-content: start; gap: 1.2rem; min-width: 0; }
+.sw-section-heading { display: flex; justify-content: space-between; align-items: end; gap: .65rem; margin-bottom: .75rem; }
+.sw-section-heading p, .sw-note { color: var(--sw-muted); font-size: .82rem; margin-top: .4rem; }
+.sw-link { color: var(--sw-teal); font-size: .85rem; text-decoration: underline; text-underline-offset: .23em; font-weight: 800; padding-block: .35rem; }
+.sw-back { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: .8rem; }
+.sw-courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .65rem; }
+.sw-course-card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: .9rem;
+  height: 100%;
+  color: inherit;
+  padding: 1.05rem;
+  background: #edf2eb;
+  border: 1px solid #ceddd2;
+  border-radius: .9rem;
+  text-decoration: none;
+}
+.sw-course-card:hover { border-color: var(--sw-teal); background: #e7efe7; }
+.sw-course-card > strong { color: var(--sw-ink); font-size: 1.12rem; line-height: 1.25; overflow-wrap: anywhere; }
+.sw-card-meta, .sw-card-foot { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .45rem; color: var(--sw-muted); font-size: .78rem; }
+.sw-card-meta span:first-child { color: var(--sw-teal); font-weight: 800; }
+.sw-card-foot { border-top: 1px solid #cfdcd3; padding-top: .55rem; }
+.sw-card-foot span:last-child { color: var(--sw-teal); font-size: 1rem; }
+.sw-panel { background: #fffdf7; border: 1px solid var(--sw-line); border-radius: .95rem; padding: clamp(.95rem, 2vw, 1.5rem); min-width: 0; }
+.sw-empty { display: flex; align-items: baseline; gap: .65rem; padding: 1rem 0 .2rem; }
+.sw-empty > span { flex: 0 0 .45rem; height: .45rem; border-radius: 50%; background: #789589; }
+.sw-empty strong, .sw-updates dt, .sw-assessments strong, .sw-assessments a { font-size: .9rem; line-height: 1.35; font-weight: 800; }
+.sw-empty p, .sw-updates dd, .sw-assessments p, .sw-result span { color: var(--sw-muted); font-size: .85rem; line-height: 1.5; margin-top: .18rem; }
+.sw-updates > div, .sw-assessments > li { padding: .78rem 0; border-bottom: 1px solid var(--sw-line); }
+.sw-updates > li { padding: .78rem 0; border-bottom: 1px solid var(--sw-line); overflow-wrap: anywhere; }
+.sw-updates > li p { color: var(--sw-muted); white-space: pre-wrap; }
+.sw-updates > div:last-child, .sw-assessments > li:last-child { border-bottom: 0; padding-bottom: .05rem; }
+.sw-assessments > li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, auto); gap: .65rem; overflow-wrap: anywhere; }
+.sw-assessments a { color: var(--sw-teal); text-underline-offset: .18em; }
+.sw-result { display: grid; justify-items: end; align-content: start; text-align: right; max-width: 9.5rem; }
+.sw-result meter { height: .48rem; width: min(100%, 4rem); margin-top: .2rem; accent-color: var(--sw-teal); }
+.sw-result meter::-webkit-meter-optimum-value { background: var(--sw-teal); }
+.sw-result meter::-moz-meter-bar { background: var(--sw-teal); }
+.sw-count { display: flex; align-items: baseline; gap: .55rem; padding-top: .55rem; color: var(--sw-muted); }
+.sw-count strong { font-size: 2rem; letter-spacing: -.05em; color: var(--sw-teal); }
+.sw-search { display: grid; gap: .35rem; margin-top: .85rem; color: var(--sw-muted); font-size: .8rem; }
+.sw-search input { box-sizing: border-box; width: min(100%, 24rem); min-height: 2.75rem; border-radius: .5rem; border: 1px solid #91a39a; padding: .5rem .65rem; background: #fffefa; color: var(--sw-ink); font: inherit; }
+@container (max-width: 700px) {
+  .sw-layout { grid-template-columns: minmax(0, 1fr); }
+}
+@container (max-width: 535px) {
+  .sw-hero { grid-template-columns: minmax(0, 1fr); }
+}
+@container (max-width: 375px) {
+  .sw-assessments > li { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
+  .sw-result { justify-items: start; max-width: none; text-align: left; }
+}
+
+.v3-student-shell .sw-hero {
+  background: #fff;
+  border-color: #d9ded8;
+  border-radius: .95rem;
+  padding: clamp(1.05rem, 2.3vw, 1.8rem);
+  align-items: center;
+}
+.v3-student-shell .sw-hero h1 {
+  font-size: clamp(1.65rem, 3.2vw, 2.55rem);
+  font-weight: 780;
+  letter-spacing: -.045em;
+}
+.v3-student-shell .sw-hero h1 + p { margin-top: .45rem; }
+.v3-student-shell .sw-layout { margin-top: 1.15rem; }
+.v3-student-shell .sw-panel { background: #fff; }
+.v3-student-shell .sw-course-card:focus-visible { outline-offset: 2px; }

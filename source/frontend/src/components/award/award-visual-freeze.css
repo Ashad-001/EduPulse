@@ -1,0 +1,39 @@
+.aw-freeze-nav-icon.MuiSvgIcon-root { width: 1.14rem; height: 1.14rem; flex-shrink: 0; }
+.aw-freeze :is(a, button, summary, input, select):focus-visible {
+  outline: 2px solid #146c60;
+  outline-offset: 3px;
+}
+.aw-freeze.aa-workspace .aa-heading { margin-bottom: 1rem; }
+.aw-freeze .aa-panel { padding: clamp(.85rem, 1.5vw, 1.05rem); }
+.aw-freeze .aa-status-list dd { overflow-wrap: anywhere; }
+.aw-freeze .aa-badge { max-width: 100%; white-space: normal; }
+.aw-freeze .aa-badge--neutral { background: #f1f2ee; border-color: #d9ded8; color: #465652; }
+.aw-freeze .aa-badge--inactive { background: #faf0e5; border-color: #ebd9c6; color: #77512f; }
+.aw-freeze .aa-badge--available { background: #edf1f8; border-color: #d9e1ed; color: #374e71; }
+.aw-freeze.aa-directory .aa-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 27rem) minmax(8rem, 11rem);
+  gap: .75rem;
+}
+.aw-freeze .aa-matches { margin: .65rem 0 0; font-variant-numeric: tabular-nums; }
+.aw-freeze.aa-directory .aa-table :is(th, td) { padding-block: .45rem; }
+.aw-freeze.aa-directory .aa-person-name { font-size: .88rem; }
+.aw-freeze.aa-directory .aa-person-id { color: #465652; font-variant-numeric: tabular-nums; }
+.aw-freeze .am-history { padding: .8rem 1rem; }
+.aw-freeze .am-history h2 { font-size: 1rem; }
+.aw-freeze .am-history p { font-size: .79rem; }
+.aw-freeze .am-history dl { grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: .45rem; margin: .6rem 0; }
+.aw-freeze .am-history dl div { background: transparent; padding: .38rem .45rem; }
+.aw-freeze .aplan-week-controls { gap: .65rem; padding-block: .75rem; }
+.aw-freeze .aplan-teaching-week { font-size: .79rem; font-weight: 700; margin: 0 0 .4rem; }
+.aw-freeze .aplan-lesson strong { order: -1; line-height: 1.22; }
+.aw-freeze .aplan-lesson-time { font-size: .74rem; }
+.aw-freeze .aplan-inbox-link { display: inline-block; width: fit-content; }
+@media (min-width: 1000px) {
+  .aw-freeze-teacher-home.aw2-teacher { gap: 12px; }
+  .aw-freeze-teacher-home .at-hero.aw2-page-header { padding-bottom: 8px; }
+  .aw-freeze-teacher-home .aw2-teacher-grid .at-panel { padding-block: 12px; }
+}
+@media (max-width: 479px) {
+  .aw-freeze.aa-directory .aa-filters { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,0 +1,28 @@
+.ap-page{max-width:1120px;margin:0 auto;padding:24px 0 48px;color:var(--ed-ink)}
+.ap-heading{margin-bottom:32px}
+.ap-heading h1{font-size:clamp(30px,5vw,48px);line-height:1.12;letter-spacing:-.045em;margin:8px 0 12px;font-weight:750}
+.ap-heading>p:last-child,.ap-card h2+p{color:var(--ed-muted);margin:0}
+.ap-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:start}
+.ap-side,.ap-card{display:grid;gap:20px;min-width:0}
+.ap-card h2{font-size:20px;line-height:1.35;font-weight:750;margin:0 0 6px}
+.ap-access{background:var(--ed-tint)}
+.ap-identity,.ap-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0}
+.ap-identity{padding:16px;border-radius:8px;background:var(--ed-canvas)}
+.ap-identity dt{font-size:12px;color:var(--ed-muted)}
+.ap-identity dd{margin:3px 0 0;font-weight:700;overflow-wrap:anywhere}
+.ap-fields{padding:0;border:0;min-width:0}
+.ap-fields label{display:grid;gap:6px;font-weight:650;min-width:0}
+.ap-wide{grid-column:1/-1}
+.ap-fields :is(input,textarea){width:100%;min-width:0;min-height:44px;padding:9px 11px;border:1px solid var(--ed-border);border-radius:8px;background:var(--ed-surface);color:var(--ed-ink);font:inherit;font-weight:400}
+.ap-fields input[type=file]{font-size:12px}
+.ap-fields input::file-selector-button{font:inherit;color:var(--ed-teal);background:var(--ed-tint);border:0;border-radius:4px;padding:4px 7px;margin-right:8px;cursor:pointer}
+.ap-fields :is(input,textarea):focus-visible{outline:2px solid var(--ed-teal);outline-offset:2px}
+.ap-fields textarea{resize:vertical}
+.ap-actions{margin-top:20px}
+.ap-signout{border-top:1px solid var(--ed-border);padding-top:16px}
+.ap-feedback,.ap-error{margin:12px 0 0;font-size:13px;overflow-wrap:anywhere}
+.ap-feedback{color:var(--ed-teal)}
+.ap-error{color:#962b33}
+.ap-page .ed-button:disabled{cursor:default}
+@media(max-width:767px){.ap-page{padding-top:12px}.ap-layout{grid-template-columns:minmax(0,1fr);gap:16px}.ap-side{gap:16px}}
+@media(max-width:420px){.ap-card{padding:16px}.ap-identity,.ap-fields{grid-template-columns:minmax(0,1fr)}}

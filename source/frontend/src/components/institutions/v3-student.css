@@ -1,0 +1,59 @@
+.v3s-panel-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .3rem 1rem;
+  margin-bottom: .45rem;
+}
+.v3s .v3s-panel-heading h2 { margin: 0; }
+.v3s-panel-heading a, .v3s-actions a { font-size: .83rem; font-weight: 750; }
+.v3s-brief, .v3s-stack { display: grid; gap: 1rem; min-width: 0; }
+.v3s-brief { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+.v3s-stack { align-content: start; gap: .75rem; }
+.v3s-brief .v3t-panel { min-width: 0; align-content: start; }
+.v3s-course > .aw2-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.v3s-focus {
+  padding: .75rem .85rem;
+  background: #edf4ef;
+  border-inline-start: 3px solid #146c60;
+  border-radius: .45rem;
+}
+.v3s-focus p, .v3s-message { margin: .22rem 0; }
+.v3s-message { white-space: pre-wrap; overflow-wrap: anywhere; }
+.v3s-trend { min-width: 0; margin-block: .7rem; }
+.v3s-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .45rem .8rem; }
+.v3s .v3t-classes li { align-content: start; }
+.v3s .v3t-classes li p { margin: 0; }
+.v3s :is(a, button, select):focus-visible, .ag-companion :is(a, button, select, input, summary):focus-visible {
+  outline: 2px solid #146c60;
+  outline-offset: 3px;
+}
+@media (max-width: 900px) {
+  .v3s-brief { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  .v3s-course > .aw2-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.v3s-brief { align-items: start; }
+
+@media (min-width: 1280px) {
+  .v3-student-shell .aw2-metrics {
+    grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  }
+}
+
+.v3s-course-cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+}
+.v3s-course-cards > li { align-content: start; }
+.v3s-course-cards > li > a { display: grid; gap: .2rem; }
+
+.v3s-freshness {
+  padding: .55rem .7rem;
+  color: #604b23;
+  background: #f7f1e5;
+  border: 1px solid #e8dabb;
+  border-radius: .5rem;
+}

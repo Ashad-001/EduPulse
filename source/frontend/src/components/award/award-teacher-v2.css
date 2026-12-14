@@ -1,0 +1,43 @@
+.aw2-teacher{gap:var(--aw2-gap)}
+.aw2-teacher .at-hero.aw2-page-header{display:flex;align-items:end;justify-content:space-between;gap:10px 18px;padding:0 0 12px;background:none;border:0;border-bottom:1px solid var(--aw2-border);border-radius:0}
+.aw2-page-title{display:grid;gap:4px;min-width:0}.aw2-page-title h1{font-size:clamp(1.6rem,3vw,2.25rem);letter-spacing:-.045em}
+.aw2-page-title p{font-size:.83rem}.aw2-page-context{display:grid;gap:6px}
+.aw2-page-context .at-checkpoint{justify-self:start;margin:0;background:var(--aw2-teal-soft);border-color:transparent}
+.aw2-teacher .aw2-metrics{grid-template-columns:repeat(auto-fit,minmax(min(126px,100%),1fr))}
+.aw2-teacher .at-panel{border-radius:var(--aw2-radius);box-shadow:var(--aw2-shadow);gap:10px}
+.aw2-teacher .at-panel h2{font-size:1.08rem;font-weight:850;letter-spacing:-.02em}
+.aw2-teacher .at-panel>p{font-size:.83rem;line-height:1.5}
+.aw2-teacher-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:stretch;gap:var(--aw2-gap)}
+.aw2-panel-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.aw2-panel-heading nav{display:flex;gap:6px 12px;flex-wrap:wrap}
+.aw2-panel-heading a,.aw2-report-link{font-size:.8rem;font-weight:800;white-space:nowrap;text-decoration:none}
+.aw2-panel-heading a:hover,.aw2-report-link:hover{text-decoration:underline;text-underline-offset:3px}
+.aw2-teacher .aw2-attention{max-height:none;overflow:visible;background:var(--aw2-surface)}
+.aw2-attention h3{font-size:.85rem;margin-top:3px}
+.aw2-academic-table th,.aw2-academic-table td{padding:8px 9px;font-size:.82rem}
+.aw2-academic-table thead th{background:#f2f4f1;font-weight:800}
+.aw2-academic-table tbody tr:hover{background:#fafbf9}
+.aw2-academic-table th small,.aw2-academic-table td small{font-size:.73rem;line-height:1.32}
+.aw2-academic-table th a{font-weight:800;text-decoration-thickness:1px}
+.aw2-academic-table .at-signal{margin:0}
+.aw2-number{font-variant-numeric:tabular-nums;font-weight:800;white-space:normal}
+.aw2-positive,.aw2-attention-chart ul{padding:0;margin:0;list-style:none}
+.aw2-positive{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:6px 12px}
+.aw2-positive li{display:grid;gap:2px;align-content:start;border-inline-start:2px solid #c8ddd3;padding-inline-start:8px;font-size:.76rem}
+.aw2-positive a{font-weight:800}.aw2-positive small{font-size:.73rem}
+.aw2-attention-plot{align-self:center;display:grid;grid-template-columns:minmax(120px,1fr) minmax(118px,1fr);align-items:center;gap:12px}
+.aw2-donut{position:relative;height:162px;min-width:0}.aw2-donut-label{pointer-events:none;position:absolute;inset:0;display:grid;place-content:center;text-align:center;font-size:.67rem;color:var(--aw2-muted)}
+.aw2-donut-label strong{font-size:1.48rem;line-height:1.1;color:var(--aw2-ink);font-variant-numeric:tabular-nums}
+.aw2-attention-chart li{display:flex;justify-content:space-between;align-items:center;gap:6px;margin:8px 0;font-size:.74rem}
+.aw2-legend-key{display:flex;align-items:center;gap:6px}.aw2-legend-key>span{width:8px;height:8px;border-radius:3px;flex:none}
+.aw2-attention-chart strong{font-variant-numeric:tabular-nums}
+.aw2-account-icon{width:23px;height:23px;border-radius:50%;background:var(--aw2-teal-soft);color:var(--aw2-teal);display:inline-grid;place-items:center;font-weight:850}
+.aw2-teacher .at-chart-frame{height:154px}
+.aw2-teacher .at-chart label{display:flex;align-items:center;gap:8px}.aw2-teacher .at-chart select{width:auto;max-width:80%;min-width:0}
+.aw2-teacher .aw2-section-links button{border:0;padding:7px 10px;min-height:36px;font-size:.8rem;font-weight:800}
+.aw2-assessment-summary{display:grid;gap:2px;justify-items:end;margin-inline-start:auto;text-align:end}
+.aw2-teacher .at-assessment summary{align-items:center}
+@media(max-width:1000px){.aw2-teacher-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:767px){.aw2-teacher .at-hero.aw2-page-header{flex-direction:column;align-items:start}.aw2-teacher{gap:12px}}
+@media(max-width:560px){.aw2-teacher .aw2-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.aw2-academic-table th,.aw2-academic-table td{padding:4px 0}.aw2-positive{grid-template-columns:1fr}.aw2-assessment-summary{max-width:37%}}
+@media(max-width:560px){.aw2-teacher .aw2-metrics:has(.aw2-metric:nth-child(3):last-child) .aw2-metric:last-child{grid-column:1/-1}}
