@@ -1,0 +1,4 @@
+id,code,title,subject,credits,teacher
+"""award-sem-offering-1""","""CALC202""","""Calculus II""","""mathematics""",3,"""award-sem-teacher-1"""
+"""award-sem-offering-2""","""PROG101""","""Programming Fundamentals""","""programming""",3,"""award-sem-teacher-2"""
+"""award-sem-offering-3""","""DATA201""","""Database Systems""","""databases""",3,"""award-sem-teacher-3"""

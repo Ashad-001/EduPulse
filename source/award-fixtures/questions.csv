@@ -1,0 +1,1099 @@
+observation,question,skill,score,maximum
+"""award-sem-offering-1-student-01-01""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-01-01""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-01-01""",3,"""theory""",7,8
+"""award-sem-offering-1-student-02-01""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-02-01""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-02-01""",3,"""theory""",7,8
+"""award-sem-offering-1-student-03-01""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-03-01""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-03-01""",3,"""theory""",6,8
+"""award-sem-offering-1-student-04-01""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-04-01""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-04-01""",3,"""theory""",6,8
+"""award-sem-offering-1-student-05-01""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-05-01""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-05-01""",3,"""theory""",6,8
+"""award-sem-offering-1-student-06-01""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-06-01""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-06-01""",3,"""theory""",6,8
+"""award-sem-offering-1-student-08-01""",1,"""formula manipulation""",0,6
+"""award-sem-offering-1-student-08-01""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-08-01""",3,"""theory""",7,8
+"""award-sem-offering-1-student-09-01""",1,"""formula manipulation""",0,6
+"""award-sem-offering-1-student-09-01""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-09-01""",3,"""theory""",7,8
+"""award-sem-offering-1-student-11-01""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-11-01""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-11-01""",3,"""theory""",6,8
+"""award-sem-offering-1-student-12-01""",1,"""formula manipulation""",3,6
+"""award-sem-offering-1-student-12-01""",2,"""applied problems""",3,6
+"""award-sem-offering-1-student-12-01""",3,"""theory""",3,8
+"""award-sem-offering-1-student-14-01""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-14-01""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-14-01""",3,"""theory""",7,8
+"""award-sem-offering-1-student-15-01""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-15-01""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-15-01""",3,"""theory""",7,8
+"""award-sem-offering-1-student-17-01""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-17-01""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-17-01""",3,"""theory""",7,8
+"""award-sem-offering-1-student-20-01""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-20-01""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-20-01""",3,"""theory""",6,8
+"""award-sem-offering-1-student-21-01""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-21-01""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-21-01""",3,"""theory""",6,8
+"""award-sem-offering-1-student-23-01""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-23-01""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-23-01""",3,"""theory""",6,8
+"""award-sem-offering-1-student-24-01""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-24-01""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-24-01""",3,"""theory""",6,8
+"""award-sem-offering-1-student-26-01""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-26-01""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-26-01""",3,"""theory""",6,8
+"""award-sem-offering-1-student-27-01""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-27-01""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-27-01""",3,"""theory""",6,8
+"""award-sem-offering-1-student-29-01""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-29-01""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-29-01""",3,"""theory""",6,8
+"""award-sem-offering-1-student-30-01""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-30-01""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-30-01""",3,"""theory""",6,8
+"""award-sem-offering-1-student-01-03""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-01-03""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-01-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-02-03""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-02-03""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-02-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-03-03""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-03-03""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-03-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-04-03""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-04-03""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-04-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-05-03""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-05-03""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-05-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-06-03""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-06-03""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-06-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-08-03""",1,"""formula manipulation""",0,6
+"""award-sem-offering-1-student-08-03""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-08-03""",3,"""theory""",7,8
+"""award-sem-offering-1-student-09-03""",1,"""formula manipulation""",0,6
+"""award-sem-offering-1-student-09-03""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-09-03""",3,"""theory""",7,8
+"""award-sem-offering-1-student-11-03""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-11-03""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-11-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-12-03""",1,"""formula manipulation""",4,6
+"""award-sem-offering-1-student-12-03""",2,"""applied problems""",3,6
+"""award-sem-offering-1-student-12-03""",3,"""theory""",4,8
+"""award-sem-offering-1-student-14-03""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-14-03""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-14-03""",3,"""theory""",8,8
+"""award-sem-offering-1-student-15-03""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-15-03""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-15-03""",3,"""theory""",7,8
+"""award-sem-offering-1-student-17-03""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-17-03""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-17-03""",3,"""theory""",7,8
+"""award-sem-offering-1-student-18-03""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-18-03""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-18-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-21-03""",1,"""formula manipulation""",0,6
+"""award-sem-offering-1-student-21-03""",2,"""applied problems""",0,6
+"""award-sem-offering-1-student-21-03""",3,"""theory""",0,8
+"""award-sem-offering-1-student-23-03""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-23-03""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-23-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-24-03""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-24-03""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-24-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-26-03""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-26-03""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-26-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-27-03""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-27-03""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-27-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-29-03""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-29-03""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-29-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-30-03""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-30-03""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-30-03""",3,"""theory""",6,8
+"""award-sem-offering-1-student-01-05""",1,"""formula manipulation""",15,20
+"""award-sem-offering-1-student-01-05""",2,"""applied problems""",14,20
+"""award-sem-offering-1-student-01-05""",3,"""theory""",14,20
+"""award-sem-offering-1-student-02-05""",1,"""formula manipulation""",15,20
+"""award-sem-offering-1-student-02-05""",2,"""applied problems""",14,20
+"""award-sem-offering-1-student-02-05""",3,"""theory""",14,20
+"""award-sem-offering-1-student-03-05""",1,"""formula manipulation""",16,20
+"""award-sem-offering-1-student-03-05""",2,"""applied problems""",16,20
+"""award-sem-offering-1-student-03-05""",3,"""theory""",16,20
+"""award-sem-offering-1-student-04-05""",1,"""formula manipulation""",15,20
+"""award-sem-offering-1-student-04-05""",2,"""applied problems""",15,20
+"""award-sem-offering-1-student-04-05""",3,"""theory""",14,20
+"""award-sem-offering-1-student-05-05""",1,"""formula manipulation""",6,20
+"""award-sem-offering-1-student-05-05""",2,"""applied problems""",6,20
+"""award-sem-offering-1-student-05-05""",3,"""theory""",5,20
+"""award-sem-offering-1-student-06-05""",1,"""formula manipulation""",17,20
+"""award-sem-offering-1-student-06-05""",2,"""applied problems""",16,20
+"""award-sem-offering-1-student-06-05""",3,"""theory""",16,20
+"""award-sem-offering-1-student-08-05""",1,"""formula manipulation""",0,20
+"""award-sem-offering-1-student-08-05""",2,"""applied problems""",20,20
+"""award-sem-offering-1-student-08-05""",3,"""theory""",18,20
+"""award-sem-offering-1-student-09-05""",1,"""formula manipulation""",0,20
+"""award-sem-offering-1-student-09-05""",2,"""applied problems""",20,20
+"""award-sem-offering-1-student-09-05""",3,"""theory""",18,20
+"""award-sem-offering-1-student-11-05""",1,"""formula manipulation""",17,20
+"""award-sem-offering-1-student-11-05""",2,"""applied problems""",16,20
+"""award-sem-offering-1-student-11-05""",3,"""theory""",16,20
+"""award-sem-offering-1-student-12-05""",1,"""formula manipulation""",14,20
+"""award-sem-offering-1-student-12-05""",2,"""applied problems""",13,20
+"""award-sem-offering-1-student-12-05""",3,"""theory""",13,20
+"""award-sem-offering-1-student-14-05""",1,"""formula manipulation""",19,20
+"""award-sem-offering-1-student-14-05""",2,"""applied problems""",18,20
+"""award-sem-offering-1-student-14-05""",3,"""theory""",18,20
+"""award-sem-offering-1-student-15-05""",1,"""formula manipulation""",20,20
+"""award-sem-offering-1-student-15-05""",2,"""applied problems""",19,20
+"""award-sem-offering-1-student-15-05""",3,"""theory""",19,20
+"""award-sem-offering-1-student-17-05""",1,"""formula manipulation""",19,20
+"""award-sem-offering-1-student-17-05""",2,"""applied problems""",19,20
+"""award-sem-offering-1-student-17-05""",3,"""theory""",19,20
+"""award-sem-offering-1-student-18-05""",1,"""formula manipulation""",15,20
+"""award-sem-offering-1-student-18-05""",2,"""applied problems""",15,20
+"""award-sem-offering-1-student-18-05""",3,"""theory""",14,20
+"""award-sem-offering-1-student-20-05""",1,"""formula manipulation""",16,20
+"""award-sem-offering-1-student-20-05""",2,"""applied problems""",16,20
+"""award-sem-offering-1-student-20-05""",3,"""theory""",15,20
+"""award-sem-offering-1-student-21-05""",1,"""formula manipulation""",15,20
+"""award-sem-offering-1-student-21-05""",2,"""applied problems""",15,20
+"""award-sem-offering-1-student-21-05""",3,"""theory""",14,20
+"""award-sem-offering-1-student-23-05""",1,"""formula manipulation""",17,20
+"""award-sem-offering-1-student-23-05""",2,"""applied problems""",16,20
+"""award-sem-offering-1-student-23-05""",3,"""theory""",16,20
+"""award-sem-offering-1-student-24-05""",1,"""formula manipulation""",16,20
+"""award-sem-offering-1-student-24-05""",2,"""applied problems""",16,20
+"""award-sem-offering-1-student-24-05""",3,"""theory""",15,20
+"""award-sem-offering-1-student-26-05""",1,"""formula manipulation""",17,20
+"""award-sem-offering-1-student-26-05""",2,"""applied problems""",17,20
+"""award-sem-offering-1-student-26-05""",3,"""theory""",17,20
+"""award-sem-offering-1-student-27-05""",1,"""formula manipulation""",15,20
+"""award-sem-offering-1-student-27-05""",2,"""applied problems""",15,20
+"""award-sem-offering-1-student-27-05""",3,"""theory""",14,20
+"""award-sem-offering-1-student-29-05""",1,"""formula manipulation""",17,20
+"""award-sem-offering-1-student-29-05""",2,"""applied problems""",17,20
+"""award-sem-offering-1-student-29-05""",3,"""theory""",17,20
+"""award-sem-offering-1-student-30-05""",1,"""formula manipulation""",17,20
+"""award-sem-offering-1-student-30-05""",2,"""applied problems""",16,20
+"""award-sem-offering-1-student-30-05""",3,"""theory""",16,20
+"""award-sem-offering-1-student-01-06""",1,"""formula manipulation""",4,6
+"""award-sem-offering-1-student-01-06""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-01-06""",3,"""theory""",5,8
+"""award-sem-offering-1-student-02-06""",1,"""formula manipulation""",4,6
+"""award-sem-offering-1-student-02-06""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-02-06""",3,"""theory""",5,8
+"""award-sem-offering-1-student-03-06""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-03-06""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-03-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-04-06""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-04-06""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-04-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-05-06""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-05-06""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-05-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-06-06""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-06-06""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-06-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-08-06""",1,"""formula manipulation""",0,6
+"""award-sem-offering-1-student-08-06""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-08-06""",3,"""theory""",7,8
+"""award-sem-offering-1-student-09-06""",1,"""formula manipulation""",0,6
+"""award-sem-offering-1-student-09-06""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-09-06""",3,"""theory""",7,8
+"""award-sem-offering-1-student-11-06""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-11-06""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-11-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-12-06""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-12-06""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-12-06""",3,"""theory""",5,8
+"""award-sem-offering-1-student-14-06""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-14-06""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-14-06""",3,"""theory""",7,8
+"""award-sem-offering-1-student-15-06""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-15-06""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-15-06""",3,"""theory""",7,8
+"""award-sem-offering-1-student-17-06""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-17-06""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-17-06""",3,"""theory""",7,8
+"""award-sem-offering-1-student-18-06""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-18-06""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-18-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-20-06""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-20-06""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-20-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-21-06""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-21-06""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-21-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-23-06""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-23-06""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-23-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-24-06""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-24-06""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-24-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-26-06""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-26-06""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-26-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-27-06""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-27-06""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-27-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-29-06""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-29-06""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-29-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-30-06""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-30-06""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-30-06""",3,"""theory""",6,8
+"""award-sem-offering-1-student-01-09""",1,"""formula manipulation""",3,6
+"""award-sem-offering-1-student-01-09""",2,"""applied problems""",3,6
+"""award-sem-offering-1-student-01-09""",3,"""theory""",4,8
+"""award-sem-offering-1-student-02-09""",1,"""formula manipulation""",3,6
+"""award-sem-offering-1-student-02-09""",2,"""applied problems""",3,6
+"""award-sem-offering-1-student-02-09""",3,"""theory""",4,8
+"""award-sem-offering-1-student-03-09""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-03-09""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-03-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-04-09""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-04-09""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-04-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-05-09""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-05-09""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-05-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-06-09""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-06-09""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-06-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-08-09""",1,"""formula manipulation""",0,6
+"""award-sem-offering-1-student-08-09""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-08-09""",3,"""theory""",7,8
+"""award-sem-offering-1-student-09-09""",1,"""formula manipulation""",0,6
+"""award-sem-offering-1-student-09-09""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-09-09""",3,"""theory""",7,8
+"""award-sem-offering-1-student-11-09""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-11-09""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-11-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-12-09""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-12-09""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-12-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-14-09""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-14-09""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-14-09""",3,"""theory""",7,8
+"""award-sem-offering-1-student-15-09""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-15-09""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-15-09""",3,"""theory""",7,8
+"""award-sem-offering-1-student-17-09""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-17-09""",2,"""applied problems""",6,6
+"""award-sem-offering-1-student-17-09""",3,"""theory""",7,8
+"""award-sem-offering-1-student-18-09""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-18-09""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-18-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-20-09""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-20-09""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-20-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-21-09""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-21-09""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-21-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-23-09""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-23-09""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-23-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-24-09""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-24-09""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-24-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-26-09""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-26-09""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-26-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-27-09""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-27-09""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-27-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-29-09""",1,"""formula manipulation""",6,6
+"""award-sem-offering-1-student-29-09""",2,"""applied problems""",5,6
+"""award-sem-offering-1-student-29-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-30-09""",1,"""formula manipulation""",5,6
+"""award-sem-offering-1-student-30-09""",2,"""applied problems""",4,6
+"""award-sem-offering-1-student-30-09""",3,"""theory""",6,8
+"""award-sem-offering-1-student-01-10""",1,"""formula manipulation""",16,33
+"""award-sem-offering-1-student-01-10""",2,"""applied problems""",16,33
+"""award-sem-offering-1-student-01-10""",3,"""theory""",15,34
+"""award-sem-offering-1-student-02-10""",1,"""formula manipulation""",16,33
+"""award-sem-offering-1-student-02-10""",2,"""applied problems""",16,33
+"""award-sem-offering-1-student-02-10""",3,"""theory""",15,34
+"""award-sem-offering-1-student-03-10""",1,"""formula manipulation""",28,33
+"""award-sem-offering-1-student-03-10""",2,"""applied problems""",27,33
+"""award-sem-offering-1-student-03-10""",3,"""theory""",28,34
+"""award-sem-offering-1-student-04-10""",1,"""formula manipulation""",27,33
+"""award-sem-offering-1-student-04-10""",2,"""applied problems""",26,33
+"""award-sem-offering-1-student-04-10""",3,"""theory""",27,34
+"""award-sem-offering-1-student-05-10""",1,"""formula manipulation""",25,33
+"""award-sem-offering-1-student-05-10""",2,"""applied problems""",24,33
+"""award-sem-offering-1-student-05-10""",3,"""theory""",25,34
+"""award-sem-offering-1-student-06-10""",1,"""formula manipulation""",27,33
+"""award-sem-offering-1-student-06-10""",2,"""applied problems""",26,33
+"""award-sem-offering-1-student-06-10""",3,"""theory""",26,34
+"""award-sem-offering-1-student-08-10""",1,"""formula manipulation""",0,33
+"""award-sem-offering-1-student-08-10""",2,"""applied problems""",33,33
+"""award-sem-offering-1-student-08-10""",3,"""theory""",30,34
+"""award-sem-offering-1-student-09-10""",1,"""formula manipulation""",0,33
+"""award-sem-offering-1-student-09-10""",2,"""applied problems""",33,33
+"""award-sem-offering-1-student-09-10""",3,"""theory""",30,34
+"""award-sem-offering-1-student-11-10""",1,"""formula manipulation""",26,33
+"""award-sem-offering-1-student-11-10""",2,"""applied problems""",26,33
+"""award-sem-offering-1-student-11-10""",3,"""theory""",26,34
+"""award-sem-offering-1-student-12-10""",1,"""formula manipulation""",31,33
+"""award-sem-offering-1-student-12-10""",2,"""applied problems""",30,33
+"""award-sem-offering-1-student-12-10""",3,"""theory""",31,34
+"""award-sem-offering-1-student-14-10""",1,"""formula manipulation""",31,33
+"""award-sem-offering-1-student-14-10""",2,"""applied problems""",31,33
+"""award-sem-offering-1-student-14-10""",3,"""theory""",31,34
+"""award-sem-offering-1-student-15-10""",1,"""formula manipulation""",33,33
+"""award-sem-offering-1-student-15-10""",2,"""applied problems""",32,33
+"""award-sem-offering-1-student-15-10""",3,"""theory""",33,34
+"""award-sem-offering-1-student-17-10""",1,"""formula manipulation""",31,33
+"""award-sem-offering-1-student-17-10""",2,"""applied problems""",30,33
+"""award-sem-offering-1-student-17-10""",3,"""theory""",31,34
+"""award-sem-offering-1-student-18-10""",1,"""formula manipulation""",27,33
+"""award-sem-offering-1-student-18-10""",2,"""applied problems""",26,33
+"""award-sem-offering-1-student-18-10""",3,"""theory""",27,34
+"""award-sem-offering-1-student-20-10""",1,"""formula manipulation""",25,33
+"""award-sem-offering-1-student-20-10""",2,"""applied problems""",25,33
+"""award-sem-offering-1-student-20-10""",3,"""theory""",25,34
+"""award-sem-offering-1-student-21-10""",1,"""formula manipulation""",29,33
+"""award-sem-offering-1-student-21-10""",2,"""applied problems""",28,33
+"""award-sem-offering-1-student-21-10""",3,"""theory""",28,34
+"""award-sem-offering-1-student-23-10""",1,"""formula manipulation""",26,33
+"""award-sem-offering-1-student-23-10""",2,"""applied problems""",26,33
+"""award-sem-offering-1-student-23-10""",3,"""theory""",26,34
+"""award-sem-offering-1-student-24-10""",1,"""formula manipulation""",28,33
+"""award-sem-offering-1-student-24-10""",2,"""applied problems""",27,33
+"""award-sem-offering-1-student-24-10""",3,"""theory""",27,34
+"""award-sem-offering-1-student-26-10""",1,"""formula manipulation""",26,33
+"""award-sem-offering-1-student-26-10""",2,"""applied problems""",25,33
+"""award-sem-offering-1-student-26-10""",3,"""theory""",25,34
+"""award-sem-offering-1-student-27-10""",1,"""formula manipulation""",29,33
+"""award-sem-offering-1-student-27-10""",2,"""applied problems""",28,33
+"""award-sem-offering-1-student-27-10""",3,"""theory""",28,34
+"""award-sem-offering-1-student-29-10""",1,"""formula manipulation""",26,33
+"""award-sem-offering-1-student-29-10""",2,"""applied problems""",25,33
+"""award-sem-offering-1-student-29-10""",3,"""theory""",26,34
+"""award-sem-offering-1-student-30-10""",1,"""formula manipulation""",25,33
+"""award-sem-offering-1-student-30-10""",2,"""applied problems""",24,33
+"""award-sem-offering-1-student-30-10""",3,"""theory""",25,34
+"""award-sem-offering-2-student-01-01""",1,"""coding""",6,6
+"""award-sem-offering-2-student-01-01""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-01-01""",3,"""theory""",7,8
+"""award-sem-offering-2-student-02-01""",1,"""coding""",6,6
+"""award-sem-offering-2-student-02-01""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-02-01""",3,"""theory""",7,8
+"""award-sem-offering-2-student-03-01""",1,"""coding""",6,6
+"""award-sem-offering-2-student-03-01""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-03-01""",3,"""theory""",6,8
+"""award-sem-offering-2-student-04-01""",1,"""coding""",5,6
+"""award-sem-offering-2-student-04-01""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-04-01""",3,"""theory""",6,8
+"""award-sem-offering-2-student-05-01""",1,"""coding""",5,6
+"""award-sem-offering-2-student-05-01""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-05-01""",3,"""theory""",6,8
+"""award-sem-offering-2-student-06-01""",1,"""coding""",6,6
+"""award-sem-offering-2-student-06-01""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-06-01""",3,"""theory""",2,8
+"""award-sem-offering-2-student-07-01""",1,"""coding""",6,6
+"""award-sem-offering-2-student-07-01""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-07-01""",3,"""theory""",2,8
+"""award-sem-offering-2-student-09-01""",1,"""coding""",5,6
+"""award-sem-offering-2-student-09-01""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-09-01""",3,"""theory""",6,8
+"""award-sem-offering-2-student-10-01""",1,"""coding""",5,6
+"""award-sem-offering-2-student-10-01""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-10-01""",3,"""theory""",6,8
+"""award-sem-offering-2-student-12-01""",1,"""coding""",3,6
+"""award-sem-offering-2-student-12-01""",2,"""debugging""",3,6
+"""award-sem-offering-2-student-12-01""",3,"""theory""",3,8
+"""award-sem-offering-2-student-13-01""",1,"""coding""",3,6
+"""award-sem-offering-2-student-13-01""",2,"""debugging""",3,6
+"""award-sem-offering-2-student-13-01""",3,"""theory""",3,8
+"""award-sem-offering-2-student-15-01""",1,"""coding""",6,6
+"""award-sem-offering-2-student-15-01""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-15-01""",3,"""theory""",8,8
+"""award-sem-offering-2-student-16-01""",1,"""coding""",6,6
+"""award-sem-offering-2-student-16-01""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-16-01""",3,"""theory""",8,8
+"""award-sem-offering-2-student-21-01""",1,"""coding""",5,6
+"""award-sem-offering-2-student-21-01""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-21-01""",3,"""theory""",6,8
+"""award-sem-offering-2-student-22-01""",1,"""coding""",5,6
+"""award-sem-offering-2-student-22-01""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-22-01""",3,"""theory""",6,8
+"""award-sem-offering-2-student-24-01""",1,"""coding""",5,6
+"""award-sem-offering-2-student-24-01""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-24-01""",3,"""theory""",6,8
+"""award-sem-offering-2-student-25-01""",1,"""coding""",5,6
+"""award-sem-offering-2-student-25-01""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-25-01""",3,"""theory""",6,8
+"""award-sem-offering-2-student-27-01""",1,"""coding""",5,6
+"""award-sem-offering-2-student-27-01""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-27-01""",3,"""theory""",6,8
+"""award-sem-offering-2-student-28-01""",1,"""coding""",6,6
+"""award-sem-offering-2-student-28-01""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-28-01""",3,"""theory""",6,8
+"""award-sem-offering-2-student-30-01""",1,"""coding""",5,6
+"""award-sem-offering-2-student-30-01""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-30-01""",3,"""theory""",6,8
+"""award-sem-offering-2-student-01-03""",1,"""coding""",5,6
+"""award-sem-offering-2-student-01-03""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-01-03""",3,"""theory""",6,8
+"""award-sem-offering-2-student-02-03""",1,"""coding""",5,6
+"""award-sem-offering-2-student-02-03""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-02-03""",3,"""theory""",6,8
+"""award-sem-offering-2-student-03-03""",1,"""coding""",6,6
+"""award-sem-offering-2-student-03-03""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-03-03""",3,"""theory""",6,8
+"""award-sem-offering-2-student-04-03""",1,"""coding""",5,6
+"""award-sem-offering-2-student-04-03""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-04-03""",3,"""theory""",6,8
+"""award-sem-offering-2-student-05-03""",1,"""coding""",5,6
+"""award-sem-offering-2-student-05-03""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-05-03""",3,"""theory""",6,8
+"""award-sem-offering-2-student-06-03""",1,"""coding""",6,6
+"""award-sem-offering-2-student-06-03""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-06-03""",3,"""theory""",2,8
+"""award-sem-offering-2-student-07-03""",1,"""coding""",6,6
+"""award-sem-offering-2-student-07-03""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-07-03""",3,"""theory""",2,8
+"""award-sem-offering-2-student-09-03""",1,"""coding""",5,6
+"""award-sem-offering-2-student-09-03""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-09-03""",3,"""theory""",6,8
+"""award-sem-offering-2-student-10-03""",1,"""coding""",5,6
+"""award-sem-offering-2-student-10-03""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-10-03""",3,"""theory""",6,8
+"""award-sem-offering-2-student-12-03""",1,"""coding""",4,6
+"""award-sem-offering-2-student-12-03""",2,"""debugging""",3,6
+"""award-sem-offering-2-student-12-03""",3,"""theory""",4,8
+"""award-sem-offering-2-student-13-03""",1,"""coding""",4,6
+"""award-sem-offering-2-student-13-03""",2,"""debugging""",3,6
+"""award-sem-offering-2-student-13-03""",3,"""theory""",4,8
+"""award-sem-offering-2-student-15-03""",1,"""coding""",6,6
+"""award-sem-offering-2-student-15-03""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-15-03""",3,"""theory""",7,8
+"""award-sem-offering-2-student-16-03""",1,"""coding""",6,6
+"""award-sem-offering-2-student-16-03""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-16-03""",3,"""theory""",8,8
+"""award-sem-offering-2-student-18-03""",1,"""coding""",5,6
+"""award-sem-offering-2-student-18-03""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-18-03""",3,"""theory""",6,8
+"""award-sem-offering-2-student-21-03""",1,"""coding""",0,6
+"""award-sem-offering-2-student-21-03""",2,"""debugging""",0,6
+"""award-sem-offering-2-student-21-03""",3,"""theory""",0,8
+"""award-sem-offering-2-student-22-03""",1,"""coding""",0,6
+"""award-sem-offering-2-student-22-03""",2,"""debugging""",0,6
+"""award-sem-offering-2-student-22-03""",3,"""theory""",0,8
+"""award-sem-offering-2-student-24-03""",1,"""coding""",5,6
+"""award-sem-offering-2-student-24-03""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-24-03""",3,"""theory""",6,8
+"""award-sem-offering-2-student-25-03""",1,"""coding""",5,6
+"""award-sem-offering-2-student-25-03""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-25-03""",3,"""theory""",6,8
+"""award-sem-offering-2-student-27-03""",1,"""coding""",5,6
+"""award-sem-offering-2-student-27-03""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-27-03""",3,"""theory""",6,8
+"""award-sem-offering-2-student-28-03""",1,"""coding""",5,6
+"""award-sem-offering-2-student-28-03""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-28-03""",3,"""theory""",6,8
+"""award-sem-offering-2-student-30-03""",1,"""coding""",5,6
+"""award-sem-offering-2-student-30-03""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-30-03""",3,"""theory""",6,8
+"""award-sem-offering-2-student-01-05""",1,"""coding""",15,20
+"""award-sem-offering-2-student-01-05""",2,"""debugging""",14,20
+"""award-sem-offering-2-student-01-05""",3,"""theory""",14,20
+"""award-sem-offering-2-student-02-05""",1,"""coding""",15,20
+"""award-sem-offering-2-student-02-05""",2,"""debugging""",14,20
+"""award-sem-offering-2-student-02-05""",3,"""theory""",14,20
+"""award-sem-offering-2-student-03-05""",1,"""coding""",15,20
+"""award-sem-offering-2-student-03-05""",2,"""debugging""",15,20
+"""award-sem-offering-2-student-03-05""",3,"""theory""",14,20
+"""award-sem-offering-2-student-04-05""",1,"""coding""",16,20
+"""award-sem-offering-2-student-04-05""",2,"""debugging""",15,20
+"""award-sem-offering-2-student-04-05""",3,"""theory""",15,20
+"""award-sem-offering-2-student-05-05""",1,"""coding""",6,20
+"""award-sem-offering-2-student-05-05""",2,"""debugging""",6,20
+"""award-sem-offering-2-student-05-05""",3,"""theory""",5,20
+"""award-sem-offering-2-student-06-05""",1,"""coding""",20,20
+"""award-sem-offering-2-student-06-05""",2,"""debugging""",20,20
+"""award-sem-offering-2-student-06-05""",3,"""theory""",2,20
+"""award-sem-offering-2-student-07-05""",1,"""coding""",20,20
+"""award-sem-offering-2-student-07-05""",2,"""debugging""",20,20
+"""award-sem-offering-2-student-07-05""",3,"""theory""",2,20
+"""award-sem-offering-2-student-09-05""",1,"""coding""",16,20
+"""award-sem-offering-2-student-09-05""",2,"""debugging""",16,20
+"""award-sem-offering-2-student-09-05""",3,"""theory""",15,20
+"""award-sem-offering-2-student-10-05""",1,"""coding""",17,20
+"""award-sem-offering-2-student-10-05""",2,"""debugging""",17,20
+"""award-sem-offering-2-student-10-05""",3,"""theory""",17,20
+"""award-sem-offering-2-student-12-05""",1,"""coding""",14,20
+"""award-sem-offering-2-student-12-05""",2,"""debugging""",13,20
+"""award-sem-offering-2-student-12-05""",3,"""theory""",13,20
+"""award-sem-offering-2-student-13-05""",1,"""coding""",14,20
+"""award-sem-offering-2-student-13-05""",2,"""debugging""",13,20
+"""award-sem-offering-2-student-13-05""",3,"""theory""",13,20
+"""award-sem-offering-2-student-15-05""",1,"""coding""",20,20
+"""award-sem-offering-2-student-15-05""",2,"""debugging""",19,20
+"""award-sem-offering-2-student-15-05""",3,"""theory""",19,20
+"""award-sem-offering-2-student-16-05""",1,"""coding""",20,20
+"""award-sem-offering-2-student-16-05""",2,"""debugging""",19,20
+"""award-sem-offering-2-student-16-05""",3,"""theory""",19,20
+"""award-sem-offering-2-student-18-05""",1,"""coding""",15,20
+"""award-sem-offering-2-student-18-05""",2,"""debugging""",15,20
+"""award-sem-offering-2-student-18-05""",3,"""theory""",14,20
+"""award-sem-offering-2-student-19-05""",1,"""coding""",15,20
+"""award-sem-offering-2-student-19-05""",2,"""debugging""",15,20
+"""award-sem-offering-2-student-19-05""",3,"""theory""",15,20
+"""award-sem-offering-2-student-21-05""",1,"""coding""",15,20
+"""award-sem-offering-2-student-21-05""",2,"""debugging""",15,20
+"""award-sem-offering-2-student-21-05""",3,"""theory""",15,20
+"""award-sem-offering-2-student-22-05""",1,"""coding""",17,20
+"""award-sem-offering-2-student-22-05""",2,"""debugging""",17,20
+"""award-sem-offering-2-student-22-05""",3,"""theory""",16,20
+"""award-sem-offering-2-student-24-05""",1,"""coding""",17,20
+"""award-sem-offering-2-student-24-05""",2,"""debugging""",16,20
+"""award-sem-offering-2-student-24-05""",3,"""theory""",16,20
+"""award-sem-offering-2-student-25-05""",1,"""coding""",16,20
+"""award-sem-offering-2-student-25-05""",2,"""debugging""",16,20
+"""award-sem-offering-2-student-25-05""",3,"""theory""",16,20
+"""award-sem-offering-2-student-27-05""",1,"""coding""",16,20
+"""award-sem-offering-2-student-27-05""",2,"""debugging""",16,20
+"""award-sem-offering-2-student-27-05""",3,"""theory""",15,20
+"""award-sem-offering-2-student-28-05""",1,"""coding""",16,20
+"""award-sem-offering-2-student-28-05""",2,"""debugging""",16,20
+"""award-sem-offering-2-student-28-05""",3,"""theory""",16,20
+"""award-sem-offering-2-student-30-05""",1,"""coding""",17,20
+"""award-sem-offering-2-student-30-05""",2,"""debugging""",17,20
+"""award-sem-offering-2-student-30-05""",3,"""theory""",16,20
+"""award-sem-offering-2-student-01-06""",1,"""coding""",4,6
+"""award-sem-offering-2-student-01-06""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-01-06""",3,"""theory""",5,8
+"""award-sem-offering-2-student-02-06""",1,"""coding""",4,6
+"""award-sem-offering-2-student-02-06""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-02-06""",3,"""theory""",5,8
+"""award-sem-offering-2-student-03-06""",1,"""coding""",5,6
+"""award-sem-offering-2-student-03-06""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-03-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-04-06""",1,"""coding""",5,6
+"""award-sem-offering-2-student-04-06""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-04-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-05-06""",1,"""coding""",5,6
+"""award-sem-offering-2-student-05-06""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-05-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-06-06""",1,"""coding""",6,6
+"""award-sem-offering-2-student-06-06""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-06-06""",3,"""theory""",2,8
+"""award-sem-offering-2-student-07-06""",1,"""coding""",6,6
+"""award-sem-offering-2-student-07-06""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-07-06""",3,"""theory""",2,8
+"""award-sem-offering-2-student-09-06""",1,"""coding""",5,6
+"""award-sem-offering-2-student-09-06""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-09-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-10-06""",1,"""coding""",5,6
+"""award-sem-offering-2-student-10-06""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-10-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-12-06""",1,"""coding""",5,6
+"""award-sem-offering-2-student-12-06""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-12-06""",3,"""theory""",5,8
+"""award-sem-offering-2-student-13-06""",1,"""coding""",5,6
+"""award-sem-offering-2-student-13-06""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-13-06""",3,"""theory""",5,8
+"""award-sem-offering-2-student-15-06""",1,"""coding""",6,6
+"""award-sem-offering-2-student-15-06""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-15-06""",3,"""theory""",8,8
+"""award-sem-offering-2-student-16-06""",1,"""coding""",6,6
+"""award-sem-offering-2-student-16-06""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-16-06""",3,"""theory""",7,8
+"""award-sem-offering-2-student-18-06""",1,"""coding""",6,6
+"""award-sem-offering-2-student-18-06""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-18-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-19-06""",1,"""coding""",6,6
+"""award-sem-offering-2-student-19-06""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-19-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-21-06""",1,"""coding""",5,6
+"""award-sem-offering-2-student-21-06""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-21-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-22-06""",1,"""coding""",5,6
+"""award-sem-offering-2-student-22-06""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-22-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-24-06""",1,"""coding""",5,6
+"""award-sem-offering-2-student-24-06""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-24-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-25-06""",1,"""coding""",5,6
+"""award-sem-offering-2-student-25-06""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-25-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-27-06""",1,"""coding""",6,6
+"""award-sem-offering-2-student-27-06""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-27-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-28-06""",1,"""coding""",6,6
+"""award-sem-offering-2-student-28-06""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-28-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-30-06""",1,"""coding""",6,6
+"""award-sem-offering-2-student-30-06""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-30-06""",3,"""theory""",6,8
+"""award-sem-offering-2-student-01-09""",1,"""coding""",3,6
+"""award-sem-offering-2-student-01-09""",2,"""debugging""",3,6
+"""award-sem-offering-2-student-01-09""",3,"""theory""",4,8
+"""award-sem-offering-2-student-02-09""",1,"""coding""",3,6
+"""award-sem-offering-2-student-02-09""",2,"""debugging""",3,6
+"""award-sem-offering-2-student-02-09""",3,"""theory""",4,8
+"""award-sem-offering-2-student-03-09""",1,"""coding""",5,6
+"""award-sem-offering-2-student-03-09""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-03-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-04-09""",1,"""coding""",5,6
+"""award-sem-offering-2-student-04-09""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-04-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-05-09""",1,"""coding""",5,6
+"""award-sem-offering-2-student-05-09""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-05-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-06-09""",1,"""coding""",6,6
+"""award-sem-offering-2-student-06-09""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-06-09""",3,"""theory""",2,8
+"""award-sem-offering-2-student-07-09""",1,"""coding""",6,6
+"""award-sem-offering-2-student-07-09""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-07-09""",3,"""theory""",2,8
+"""award-sem-offering-2-student-09-09""",1,"""coding""",6,6
+"""award-sem-offering-2-student-09-09""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-09-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-10-09""",1,"""coding""",5,6
+"""award-sem-offering-2-student-10-09""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-10-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-12-09""",1,"""coding""",6,6
+"""award-sem-offering-2-student-12-09""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-12-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-13-09""",1,"""coding""",6,6
+"""award-sem-offering-2-student-13-09""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-13-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-15-09""",1,"""coding""",6,6
+"""award-sem-offering-2-student-15-09""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-15-09""",3,"""theory""",7,8
+"""award-sem-offering-2-student-16-09""",1,"""coding""",6,6
+"""award-sem-offering-2-student-16-09""",2,"""debugging""",6,6
+"""award-sem-offering-2-student-16-09""",3,"""theory""",7,8
+"""award-sem-offering-2-student-18-09""",1,"""coding""",5,6
+"""award-sem-offering-2-student-18-09""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-18-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-19-09""",1,"""coding""",6,6
+"""award-sem-offering-2-student-19-09""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-19-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-21-09""",1,"""coding""",5,6
+"""award-sem-offering-2-student-21-09""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-21-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-22-09""",1,"""coding""",5,6
+"""award-sem-offering-2-student-22-09""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-22-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-24-09""",1,"""coding""",5,6
+"""award-sem-offering-2-student-24-09""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-24-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-25-09""",1,"""coding""",5,6
+"""award-sem-offering-2-student-25-09""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-25-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-27-09""",1,"""coding""",6,6
+"""award-sem-offering-2-student-27-09""",2,"""debugging""",5,6
+"""award-sem-offering-2-student-27-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-28-09""",1,"""coding""",5,6
+"""award-sem-offering-2-student-28-09""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-28-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-30-09""",1,"""coding""",5,6
+"""award-sem-offering-2-student-30-09""",2,"""debugging""",4,6
+"""award-sem-offering-2-student-30-09""",3,"""theory""",6,8
+"""award-sem-offering-2-student-01-10""",1,"""coding""",16,33
+"""award-sem-offering-2-student-01-10""",2,"""debugging""",16,33
+"""award-sem-offering-2-student-01-10""",3,"""theory""",15,34
+"""award-sem-offering-2-student-02-10""",1,"""coding""",16,33
+"""award-sem-offering-2-student-02-10""",2,"""debugging""",16,33
+"""award-sem-offering-2-student-02-10""",3,"""theory""",15,34
+"""award-sem-offering-2-student-03-10""",1,"""coding""",26,33
+"""award-sem-offering-2-student-03-10""",2,"""debugging""",25,33
+"""award-sem-offering-2-student-03-10""",3,"""theory""",25,34
+"""award-sem-offering-2-student-04-10""",1,"""coding""",27,33
+"""award-sem-offering-2-student-04-10""",2,"""debugging""",26,33
+"""award-sem-offering-2-student-04-10""",3,"""theory""",27,34
+"""award-sem-offering-2-student-05-10""",1,"""coding""",28,33
+"""award-sem-offering-2-student-05-10""",2,"""debugging""",27,33
+"""award-sem-offering-2-student-05-10""",3,"""theory""",28,34
+"""award-sem-offering-2-student-06-10""",1,"""coding""",33,33
+"""award-sem-offering-2-student-06-10""",2,"""debugging""",33,33
+"""award-sem-offering-2-student-06-10""",3,"""theory""",4,34
+"""award-sem-offering-2-student-07-10""",1,"""coding""",33,33
+"""award-sem-offering-2-student-07-10""",2,"""debugging""",33,33
+"""award-sem-offering-2-student-07-10""",3,"""theory""",4,34
+"""award-sem-offering-2-student-09-10""",1,"""coding""",25,33
+"""award-sem-offering-2-student-09-10""",2,"""debugging""",24,33
+"""award-sem-offering-2-student-09-10""",3,"""theory""",24,34
+"""award-sem-offering-2-student-10-10""",1,"""coding""",29,33
+"""award-sem-offering-2-student-10-10""",2,"""debugging""",28,33
+"""award-sem-offering-2-student-10-10""",3,"""theory""",28,34
+"""award-sem-offering-2-student-12-10""",1,"""coding""",31,33
+"""award-sem-offering-2-student-12-10""",2,"""debugging""",30,33
+"""award-sem-offering-2-student-12-10""",3,"""theory""",31,34
+"""award-sem-offering-2-student-13-10""",1,"""coding""",31,33
+"""award-sem-offering-2-student-13-10""",2,"""debugging""",30,33
+"""award-sem-offering-2-student-13-10""",3,"""theory""",31,34
+"""award-sem-offering-2-student-15-10""",1,"""coding""",31,33
+"""award-sem-offering-2-student-15-10""",2,"""debugging""",31,33
+"""award-sem-offering-2-student-15-10""",3,"""theory""",31,34
+"""award-sem-offering-2-student-16-10""",1,"""coding""",33,33
+"""award-sem-offering-2-student-16-10""",2,"""debugging""",33,33
+"""award-sem-offering-2-student-16-10""",3,"""theory""",34,34
+"""award-sem-offering-2-student-18-10""",1,"""coding""",26,33
+"""award-sem-offering-2-student-18-10""",2,"""debugging""",26,33
+"""award-sem-offering-2-student-18-10""",3,"""theory""",26,34
+"""award-sem-offering-2-student-19-10""",1,"""coding""",27,33
+"""award-sem-offering-2-student-19-10""",2,"""debugging""",27,33
+"""award-sem-offering-2-student-19-10""",3,"""theory""",27,34
+"""award-sem-offering-2-student-21-10""",1,"""coding""",25,33
+"""award-sem-offering-2-student-21-10""",2,"""debugging""",24,33
+"""award-sem-offering-2-student-21-10""",3,"""theory""",24,34
+"""award-sem-offering-2-student-22-10""",1,"""coding""",26,33
+"""award-sem-offering-2-student-22-10""",2,"""debugging""",25,33
+"""award-sem-offering-2-student-22-10""",3,"""theory""",26,34
+"""award-sem-offering-2-student-24-10""",1,"""coding""",25,33
+"""award-sem-offering-2-student-24-10""",2,"""debugging""",24,33
+"""award-sem-offering-2-student-24-10""",3,"""theory""",25,34
+"""award-sem-offering-2-student-25-10""",1,"""coding""",28,33
+"""award-sem-offering-2-student-25-10""",2,"""debugging""",28,33
+"""award-sem-offering-2-student-25-10""",3,"""theory""",28,34
+"""award-sem-offering-2-student-27-10""",1,"""coding""",27,33
+"""award-sem-offering-2-student-27-10""",2,"""debugging""",27,33
+"""award-sem-offering-2-student-27-10""",3,"""theory""",27,34
+"""award-sem-offering-2-student-28-10""",1,"""coding""",29,33
+"""award-sem-offering-2-student-28-10""",2,"""debugging""",28,33
+"""award-sem-offering-2-student-28-10""",3,"""theory""",28,34
+"""award-sem-offering-2-student-30-10""",1,"""coding""",27,33
+"""award-sem-offering-2-student-30-10""",2,"""debugging""",26,33
+"""award-sem-offering-2-student-30-10""",3,"""theory""",27,34
+"""award-sem-offering-3-student-01-01""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-01-01""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-01-01""",3,"""theory""",7,8
+"""award-sem-offering-3-student-02-01""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-02-01""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-02-01""",3,"""theory""",7,8
+"""award-sem-offering-3-student-03-01""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-03-01""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-03-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-04-01""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-04-01""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-04-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-05-01""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-05-01""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-05-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-06-01""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-06-01""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-06-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-07-01""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-07-01""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-07-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-08-01""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-08-01""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-08-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-10-01""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-10-01""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-10-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-11-01""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-11-01""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-11-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-13-01""",1,"""SQL writing""",3,6
+"""award-sem-offering-3-student-13-01""",2,"""ERD/design""",3,6
+"""award-sem-offering-3-student-13-01""",3,"""theory""",3,8
+"""award-sem-offering-3-student-14-01""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-14-01""",2,"""ERD/design""",6,6
+"""award-sem-offering-3-student-14-01""",3,"""theory""",8,8
+"""award-sem-offering-3-student-16-01""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-16-01""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-16-01""",3,"""theory""",7,8
+"""award-sem-offering-3-student-17-01""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-17-01""",2,"""ERD/design""",6,6
+"""award-sem-offering-3-student-17-01""",3,"""theory""",7,8
+"""award-sem-offering-3-student-20-01""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-20-01""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-20-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-22-01""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-22-01""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-22-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-23-01""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-23-01""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-23-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-25-01""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-25-01""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-25-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-26-01""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-26-01""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-26-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-28-01""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-28-01""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-28-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-29-01""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-29-01""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-29-01""",3,"""theory""",6,8
+"""award-sem-offering-3-student-01-03""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-01-03""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-01-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-02-03""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-02-03""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-02-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-03-03""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-03-03""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-03-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-04-03""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-04-03""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-04-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-05-03""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-05-03""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-05-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-06-03""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-06-03""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-06-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-07-03""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-07-03""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-07-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-08-03""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-08-03""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-08-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-10-03""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-10-03""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-10-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-11-03""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-11-03""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-11-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-13-03""",1,"""SQL writing""",4,6
+"""award-sem-offering-3-student-13-03""",2,"""ERD/design""",3,6
+"""award-sem-offering-3-student-13-03""",3,"""theory""",4,8
+"""award-sem-offering-3-student-14-03""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-14-03""",2,"""ERD/design""",6,6
+"""award-sem-offering-3-student-14-03""",3,"""theory""",7,8
+"""award-sem-offering-3-student-16-03""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-16-03""",2,"""ERD/design""",6,6
+"""award-sem-offering-3-student-16-03""",3,"""theory""",7,8
+"""award-sem-offering-3-student-17-03""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-17-03""",2,"""ERD/design""",6,6
+"""award-sem-offering-3-student-17-03""",3,"""theory""",7,8
+"""award-sem-offering-3-student-22-03""",1,"""SQL writing""",0,6
+"""award-sem-offering-3-student-22-03""",2,"""ERD/design""",0,6
+"""award-sem-offering-3-student-22-03""",3,"""theory""",0,8
+"""award-sem-offering-3-student-23-03""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-23-03""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-23-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-25-03""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-25-03""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-25-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-26-03""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-26-03""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-26-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-28-03""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-28-03""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-28-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-29-03""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-29-03""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-29-03""",3,"""theory""",6,8
+"""award-sem-offering-3-student-01-05""",1,"""SQL writing""",15,20
+"""award-sem-offering-3-student-01-05""",2,"""ERD/design""",14,20
+"""award-sem-offering-3-student-01-05""",3,"""theory""",14,20
+"""award-sem-offering-3-student-02-05""",1,"""SQL writing""",15,20
+"""award-sem-offering-3-student-02-05""",2,"""ERD/design""",14,20
+"""award-sem-offering-3-student-02-05""",3,"""theory""",14,20
+"""award-sem-offering-3-student-03-05""",1,"""SQL writing""",17,20
+"""award-sem-offering-3-student-03-05""",2,"""ERD/design""",17,20
+"""award-sem-offering-3-student-03-05""",3,"""theory""",16,20
+"""award-sem-offering-3-student-04-05""",1,"""SQL writing""",17,20
+"""award-sem-offering-3-student-04-05""",2,"""ERD/design""",17,20
+"""award-sem-offering-3-student-04-05""",3,"""theory""",16,20
+"""award-sem-offering-3-student-05-05""",1,"""SQL writing""",6,20
+"""award-sem-offering-3-student-05-05""",2,"""ERD/design""",6,20
+"""award-sem-offering-3-student-05-05""",3,"""theory""",5,20
+"""award-sem-offering-3-student-06-05""",1,"""SQL writing""",15,20
+"""award-sem-offering-3-student-06-05""",2,"""ERD/design""",15,20
+"""award-sem-offering-3-student-06-05""",3,"""theory""",14,20
+"""award-sem-offering-3-student-07-05""",1,"""SQL writing""",15,20
+"""award-sem-offering-3-student-07-05""",2,"""ERD/design""",15,20
+"""award-sem-offering-3-student-07-05""",3,"""theory""",14,20
+"""award-sem-offering-3-student-08-05""",1,"""SQL writing""",17,20
+"""award-sem-offering-3-student-08-05""",2,"""ERD/design""",17,20
+"""award-sem-offering-3-student-08-05""",3,"""theory""",17,20
+"""award-sem-offering-3-student-10-05""",1,"""SQL writing""",17,20
+"""award-sem-offering-3-student-10-05""",2,"""ERD/design""",17,20
+"""award-sem-offering-3-student-10-05""",3,"""theory""",17,20
+"""award-sem-offering-3-student-11-05""",1,"""SQL writing""",17,20
+"""award-sem-offering-3-student-11-05""",2,"""ERD/design""",17,20
+"""award-sem-offering-3-student-11-05""",3,"""theory""",16,20
+"""award-sem-offering-3-student-13-05""",1,"""SQL writing""",14,20
+"""award-sem-offering-3-student-13-05""",2,"""ERD/design""",13,20
+"""award-sem-offering-3-student-13-05""",3,"""theory""",13,20
+"""award-sem-offering-3-student-14-05""",1,"""SQL writing""",19,20
+"""award-sem-offering-3-student-14-05""",2,"""ERD/design""",19,20
+"""award-sem-offering-3-student-14-05""",3,"""theory""",18,20
+"""award-sem-offering-3-student-16-05""",1,"""SQL writing""",20,20
+"""award-sem-offering-3-student-16-05""",2,"""ERD/design""",19,20
+"""award-sem-offering-3-student-16-05""",3,"""theory""",19,20
+"""award-sem-offering-3-student-17-05""",1,"""SQL writing""",20,20
+"""award-sem-offering-3-student-17-05""",2,"""ERD/design""",20,20
+"""award-sem-offering-3-student-17-05""",3,"""theory""",19,20
+"""award-sem-offering-3-student-19-05""",1,"""SQL writing""",17,20
+"""award-sem-offering-3-student-19-05""",2,"""ERD/design""",17,20
+"""award-sem-offering-3-student-19-05""",3,"""theory""",16,20
+"""award-sem-offering-3-student-20-05""",1,"""SQL writing""",17,20
+"""award-sem-offering-3-student-20-05""",2,"""ERD/design""",16,20
+"""award-sem-offering-3-student-20-05""",3,"""theory""",16,20
+"""award-sem-offering-3-student-22-05""",1,"""SQL writing""",16,20
+"""award-sem-offering-3-student-22-05""",2,"""ERD/design""",16,20
+"""award-sem-offering-3-student-22-05""",3,"""theory""",16,20
+"""award-sem-offering-3-student-23-05""",1,"""SQL writing""",17,20
+"""award-sem-offering-3-student-23-05""",2,"""ERD/design""",16,20
+"""award-sem-offering-3-student-23-05""",3,"""theory""",16,20
+"""award-sem-offering-3-student-25-05""",1,"""SQL writing""",16,20
+"""award-sem-offering-3-student-25-05""",2,"""ERD/design""",16,20
+"""award-sem-offering-3-student-25-05""",3,"""theory""",15,20
+"""award-sem-offering-3-student-26-05""",1,"""SQL writing""",17,20
+"""award-sem-offering-3-student-26-05""",2,"""ERD/design""",17,20
+"""award-sem-offering-3-student-26-05""",3,"""theory""",17,20
+"""award-sem-offering-3-student-28-05""",1,"""SQL writing""",16,20
+"""award-sem-offering-3-student-28-05""",2,"""ERD/design""",16,20
+"""award-sem-offering-3-student-28-05""",3,"""theory""",15,20
+"""award-sem-offering-3-student-29-05""",1,"""SQL writing""",15,20
+"""award-sem-offering-3-student-29-05""",2,"""ERD/design""",15,20
+"""award-sem-offering-3-student-29-05""",3,"""theory""",14,20
+"""award-sem-offering-3-student-01-06""",1,"""SQL writing""",4,6
+"""award-sem-offering-3-student-01-06""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-01-06""",3,"""theory""",5,8
+"""award-sem-offering-3-student-02-06""",1,"""SQL writing""",4,6
+"""award-sem-offering-3-student-02-06""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-02-06""",3,"""theory""",5,8
+"""award-sem-offering-3-student-03-06""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-03-06""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-03-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-04-06""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-04-06""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-04-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-05-06""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-05-06""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-05-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-06-06""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-06-06""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-06-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-07-06""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-07-06""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-07-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-08-06""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-08-06""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-08-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-10-06""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-10-06""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-10-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-11-06""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-11-06""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-11-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-13-06""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-13-06""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-13-06""",3,"""theory""",5,8
+"""award-sem-offering-3-student-14-06""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-14-06""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-14-06""",3,"""theory""",7,8
+"""award-sem-offering-3-student-16-06""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-16-06""",2,"""ERD/design""",6,6
+"""award-sem-offering-3-student-16-06""",3,"""theory""",7,8
+"""award-sem-offering-3-student-17-06""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-17-06""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-17-06""",3,"""theory""",7,8
+"""award-sem-offering-3-student-19-06""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-19-06""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-19-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-20-06""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-20-06""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-20-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-22-06""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-22-06""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-22-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-23-06""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-23-06""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-23-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-25-06""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-25-06""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-25-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-26-06""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-26-06""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-26-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-28-06""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-28-06""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-28-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-29-06""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-29-06""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-29-06""",3,"""theory""",6,8
+"""award-sem-offering-3-student-01-09""",1,"""SQL writing""",3,6
+"""award-sem-offering-3-student-01-09""",2,"""ERD/design""",3,6
+"""award-sem-offering-3-student-01-09""",3,"""theory""",4,8
+"""award-sem-offering-3-student-02-09""",1,"""SQL writing""",3,6
+"""award-sem-offering-3-student-02-09""",2,"""ERD/design""",3,6
+"""award-sem-offering-3-student-02-09""",3,"""theory""",4,8
+"""award-sem-offering-3-student-03-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-03-09""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-03-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-04-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-04-09""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-04-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-05-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-05-09""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-05-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-06-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-06-09""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-06-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-07-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-07-09""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-07-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-08-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-08-09""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-08-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-10-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-10-09""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-10-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-11-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-11-09""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-11-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-13-09""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-13-09""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-13-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-14-09""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-14-09""",2,"""ERD/design""",6,6
+"""award-sem-offering-3-student-14-09""",3,"""theory""",7,8
+"""award-sem-offering-3-student-16-09""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-16-09""",2,"""ERD/design""",6,6
+"""award-sem-offering-3-student-16-09""",3,"""theory""",7,8
+"""award-sem-offering-3-student-17-09""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-17-09""",2,"""ERD/design""",6,6
+"""award-sem-offering-3-student-17-09""",3,"""theory""",8,8
+"""award-sem-offering-3-student-19-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-19-09""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-19-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-20-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-20-09""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-20-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-22-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-22-09""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-22-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-23-09""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-23-09""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-23-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-25-09""",1,"""SQL writing""",6,6
+"""award-sem-offering-3-student-25-09""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-25-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-26-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-26-09""",2,"""ERD/design""",5,6
+"""award-sem-offering-3-student-26-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-28-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-28-09""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-28-09""",3,"""theory""",6,8
+"""award-sem-offering-3-student-29-09""",1,"""SQL writing""",5,6
+"""award-sem-offering-3-student-29-09""",2,"""ERD/design""",4,6
+"""award-sem-offering-3-student-29-09""",3,"""theory""",6,8

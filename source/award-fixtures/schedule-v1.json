@@ -1,0 +1,95 @@
+{
+  "contract": "edupulse.award-schedule.v1",
+  "version": 1,
+  "institution": "AWARD-EP003",
+  "source": "award-synthetic-semester-v1",
+  "term": "award-sem-term",
+  "timezone": "Asia/Bahrain",
+  "sessions": [
+    {
+      "id": "award-calc-lecture",
+      "offering": "award-sem-offering-1",
+      "weekday": 0,
+      "starts": "09:00",
+      "ends": "10:15",
+      "room": "Cedar Hall 201",
+      "kind": "Lecture",
+      "from": "2026-09-07",
+      "through": "2026-12-27"
+    },
+    {
+      "id": "award-calc-tutorial",
+      "offering": "award-sem-offering-1",
+      "weekday": 2,
+      "starts": "11:00",
+      "ends": "12:00",
+      "room": "Cedar Hall 204",
+      "kind": "Tutorial",
+      "from": "2026-09-07",
+      "through": "2026-12-27"
+    },
+    {
+      "id": "award-prog-lecture",
+      "offering": "award-sem-offering-2",
+      "weekday": 0,
+      "starts": "11:00",
+      "ends": "12:15",
+      "room": "Innovation Hall 105",
+      "kind": "Lecture",
+      "from": "2026-09-07",
+      "through": "2026-12-27"
+    },
+    {
+      "id": "award-prog-lab",
+      "offering": "award-sem-offering-2",
+      "weekday": 1,
+      "starts": "13:00",
+      "ends": "14:30",
+      "room": "Innovation Lab 2",
+      "kind": "Lab",
+      "from": "2026-09-07",
+      "through": "2026-12-27"
+    },
+    {
+      "id": "award-data-lecture",
+      "offering": "award-sem-offering-3",
+      "weekday": 3,
+      "starts": "10:00",
+      "ends": "11:15",
+      "room": "Cedar Hall 203",
+      "kind": "Lecture",
+      "from": "2026-09-07",
+      "through": "2026-12-27"
+    },
+    {
+      "id": "award-data-lab",
+      "offering": "award-sem-offering-3",
+      "weekday": 6,
+      "starts": "13:00",
+      "ends": "14:30",
+      "room": "Innovation Lab 3",
+      "kind": "Lab",
+      "from": "2026-09-07",
+      "through": "2026-12-27"
+    }
+  ],
+  "exceptions": [
+    {
+      "session": "award-calc-lecture",
+      "date": "2026-11-09",
+      "status": "cancelled",
+      "replacement": null
+    },
+    {
+      "session": "award-prog-lab",
+      "date": "2026-11-10",
+      "status": "rescheduled",
+      "replacement": {
+        "date": "2026-11-12",
+        "starts": "13:00",
+        "ends": "14:30",
+        "room": "Innovation Lab 1"
+      }
+    }
+  ]
+}

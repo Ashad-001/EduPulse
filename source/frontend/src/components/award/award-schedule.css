@@ -1,0 +1,78 @@
+.aplan { display:grid; gap:1.15rem; color:#202c2c; }
+.aplan-header,.aplan-week-controls,.aplan-toolbar,.aplan-panel>header { display:flex; justify-content:space-between; align-items:flex-start; gap:1rem; }
+.aplan-header h1 { font-size:clamp(1.9rem,3vw,2.6rem); letter-spacing:-.045em; margin:0; }
+.aplan h2,.aplan-summary h2 { font-size:1.12rem; letter-spacing:-.02em; margin:0; }
+.aplan h3 { margin:1rem 0 .6rem; font-size:1rem; }
+.aplan p,.aplan-summary p { color:#52645d; margin:.35rem 0; }
+.aplan-clock,.aplan-panel,.aplan-week-controls,.aplan-grid-frame { border:1px solid #d9ded8; border-radius:.8rem; background:white; }
+.aplan-clock { background:#e8f3ed; min-width:12rem; padding:.7rem .85rem; display:grid; gap:.23rem; font-size:.82rem; }
+.aplan-clock small,.aplan-event small,.aplan-preferences small { color:#52645d; }
+.aplan-panel,.aplan-week-controls { padding:clamp(.85rem,2vw,1.25rem); min-width:0; }
+.aplan-controls,.aplan-links { display:flex; flex-wrap:wrap; gap:.45rem; }
+.aplan-controls .ed-button[aria-pressed=true],.aplan-days .ed-button[aria-pressed=true],.aplan-links a[aria-current=page] { background:#e8f3ed; border-color:#92b9aa; color:#135c50; }
+.aplan-links a,.aplan-summary a { color:#146c60; }
+.aplan-links a { border:1px solid #d9ded8; background:white; border-radius:.45rem; padding:.55rem .75rem; }
+.aplan .ed-button:focus-visible,.aplan a:focus-visible,.aplan input:focus-visible { outline:2px solid #146c60; outline-offset:3px; }
+.aplan .ed-button.aplan-primary { background:#146c60; border-color:#146c60; color:white; }
+.aplan .ed-button.aplan-primary:hover:not(:disabled) { background:#10564d; }
+.aplan .ed-button:disabled { opacity:.55; }
+.aplan-toolbar { align-items:center; }
+.aplan-legend { padding:0; margin:0; list-style:none; display:flex; gap:.45rem 1rem; flex-wrap:wrap; }
+.aplan-legend li { display:flex; align-items:center; gap:.35rem; font-size:.8rem; }
+.aplan-legend i { width:.65rem; height:.65rem; border-radius:50%; background:var(--lesson-accent); }
+.aplan-tone-0 { --lesson-accent:#874b1e; --lesson-bg:#faeee0; }
+.aplan-tone-1 { --lesson-accent:#146c60; --lesson-bg:#e2f1e9; }
+.aplan-tone-2 { --lesson-accent:#375674; --lesson-bg:#e8eff6; }
+.aplan-grid,.aplan-grid-head { display:grid; grid-template-columns:4.5rem repeat(5,minmax(0,1fr)); }
+.aplan-grid { position:relative; }
+.aplan-grid-head { background:#f6f5f1; border-bottom:1px solid #d9ded8; border-radius:.8rem .8rem 0 0; }
+.aplan-grid-head>span,.aplan-grid-head>div { padding:.65rem .5rem; font-size:.8rem; }
+.aplan-grid-head>div { display:grid; border-left:1px solid #d9ded8; }
+.aplan-grid-head .aplan-today { background:#e8f3ed; }
+.aplan-hour { grid-column:1/-1; display:grid; grid-template-columns:4.5rem 1fr; border-top:1px solid #e9ebe8; color:#52645d; }
+.aplan-hour span { padding:.25rem .45rem; font-size:.73rem; }
+.aplan-hour i { border-left:1px solid #e9ebe8; }
+.aplan-slot { z-index:1; min-width:0; display:flex; padding:2px 4px; }
+.aplan-lesson { width:100%; min-width:0; background:var(--lesson-bg); border-left:3px solid var(--lesson-accent); border-radius:.5rem; padding:.4rem .5rem; display:grid; align-content:start; gap:.08rem; font-size:.79rem; overflow-wrap:anywhere; }
+.aplan-lesson-time,.aplan-lesson-state { color:var(--lesson-accent); font-weight:750; font-variant-numeric:tabular-nums; }
+.aplan-cancelled { --lesson-bg:#f5e9e6; --lesson-accent:#914837; text-decoration:none; }
+.aplan-days { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:.33rem; }
+.aplan-days .ed-button { display:grid; justify-items:center; min-width:0; padding:.35rem .1rem; font-size:.8rem; line-height:1.15; }
+.aplan-days .ed-button strong { font-size:1rem; }
+.aplan-small-agenda { display:none; }
+.aplan-entries { list-style:none; padding:0; margin:.55rem 0; display:grid; gap:.45rem; }
+.aplan-event { display:grid; grid-template-columns:1.5rem minmax(0,1fr) auto; gap:.5rem; align-items:start; }
+.aplan-event-icon { color:#146c60; font-size:1.1rem; }
+.aplan-event small,.aplan-preferences small,.aplan-event-when { display:block; font-size:.78rem; }
+.aplan-event-when { color:#52645d; text-align:right; }
+.aplan-summary header a,.aplan-inbox-link { white-space:nowrap; font-size:.86rem; }
+.aplan-summary li,.aplan-reminder { border-bottom:1px solid #e4e8e2; padding:.55rem 0; }
+.aplan-summary .aplan-event { grid-template-columns:1.2rem minmax(0,1fr); }
+.aplan-summary .aplan-event-when { grid-column:2; text-align:left; }
+.aplan-reminder { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:1rem; }
+.aplan-kicker { font-size:.72rem; font-weight:750; color:#49665c; }
+.aplan-preferences { margin:.8rem 0; }
+.aplan-preferences label { display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:.75rem 0; border-bottom:1px solid #d9ded8; cursor:pointer; }
+.aplan-preferences input { width:1.25rem; height:1.25rem; accent-color:#146c60; }
+@media(max-width:1023px) {
+  .aplan-desktop-grid,.aplan-view-buttons { display:none; }
+  .aplan-small-agenda { display:block; }
+}
+@media(max-width:580px) {
+  .aplan-header,.aplan-week-controls,.aplan-panel>header { flex-wrap:wrap; }
+  .aplan-clock { width:100%; }
+  .aplan-controls { width:100%; }
+  .aplan-controls .ed-button { flex:1; }
+  .aplan-reminder { grid-template-columns:minmax(0,1fr); gap:.35rem; }
+  .aplan-reminder>.ed-button { justify-self:start; }
+  .aplan-event { grid-template-columns:1.2rem minmax(0,1fr); }
+  .aplan-event-when { grid-column:2; text-align:left; }
+}
+.aplan-recorded { display:block; color:#52645d; margin:.3rem 0 0 2rem; font-size:.74rem; }
+.aplan-grid::before { content:""; position:absolute; inset:0 0 0 4.5rem; pointer-events:none;
+  background:linear-gradient(to right,transparent calc(100% - 1px),#e9ebe8 0) 0 0 / 20% 100%; }
+.aplan-slot .aplan-lesson { padding:.28rem .45rem; line-height:1.22; }
+.aplan-controls .ed-button[aria-disabled=true] { opacity:.55; }
+.aplan-deadline-list { margin-top:.5rem; font-size:.84rem; }
+.aplan-deadline-list summary { color:#146c60; cursor:pointer; }
+.aplan-deadline-list .as-panel { margin-top:.55rem; }

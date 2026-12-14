@@ -1,0 +1,28 @@
+.mp-page{display:grid;gap:24px;min-width:0;overflow-wrap:anywhere}
+.mp-heading{display:flex;justify-content:space-between;align-items:start;gap:24px}
+.mp-heading h1{font-size:36px;line-height:1.25;font-weight:600;margin:8px 0!important;letter-spacing:-1px}
+.mp-heading p,.mp-source p,.mp-course header p,.mp-caption,.mp-boundary p{color:var(--ed-muted)}
+.mp-identity{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.mp-identity>div{display:flex;flex-direction:column;gap:6px;min-width:0}
+.mp-label{font-size:12px;color:var(--ed-muted)}
+.mp-boundary,.mp-course{display:grid;gap:20px}
+.mp-page h2{font-size:20px;font-weight:600;line-height:1.4}
+.mp-boundary dl,.mp-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0}
+.mp-page dt{font-size:12px;color:var(--ed-muted)}
+.mp-page dd{margin:6px 0 0;font-weight:600}
+.mp-counts{padding-block:16px;border-block:1px solid var(--ed-border)}
+.mp-counts dd{font-size:26px;font-variant-numeric:tabular-nums}
+.mp-caption{font-size:12px;line-height:1.6}
+.mp-table{overflow:auto;max-width:100%;border:1px solid var(--ed-border);border-radius:8px}
+.mp-table table{width:100%;min-width:600px;border-collapse:collapse;text-align:left}
+.mp-table th,.mp-table td{padding:14px 16px;vertical-align:top;border-bottom:1px solid var(--ed-border)}
+.mp-table th{font-size:12px;background:var(--ed-canvas);color:var(--ed-muted)}
+.mp-table tbody tr:last-child td{border-bottom:0}
+.mp-metadata{display:grid;gap:20px;min-width:0}
+.mp-metadata p{color:var(--ed-muted);line-height:1.65;margin:0}
+.mp-metadata h3{font-size:18px;margin:0 0 16px}
+.mp-assessment{padding-block:20px;border-top:1px solid var(--ed-border)}
+.mp-assessment h4{font-size:16px;margin:0 0 16px}
+.mp-assessment dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin:0}
+@media(max-width:1000px){.mp-identity{grid-template-columns:1fr}.mp-heading{flex-direction:column}}
+@media(max-width:600px){.mp-heading h1{font-size:28px;letter-spacing:0}.mp-heading .ed-button{width:100%}.mp-boundary dl{grid-template-columns:1fr}.mp-counts{grid-template-columns:repeat(2,minmax(0,1fr))}.mp-page .ed-card{padding:20px}}

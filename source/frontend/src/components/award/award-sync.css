@@ -1,0 +1,52 @@
+.aw-sync header, .aw-grade-updates header, .aw-grade-updates li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem;
+}
+.aw-sync h2, .aw-follow h2, .aw-grade-updates h2 { margin: 0; }
+.aw-sync p, .aw-follow p, .aw-grade-updates p { margin: .45rem 0; }
+.aw-sync-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.1rem), 1fr));
+  gap: .65rem;
+  margin: .9rem 0;
+}
+.aw-sync-steps > div {
+  background: #f6f5f1;
+  border: 1px solid #d9ded8;
+  border-radius: .65rem;
+  padding: .65rem .8rem;
+  min-width: 0;
+}
+.aw-sync-steps dt, .aw-follow-meta, .aw-grade-updates small { color: #4b5c56; font-size: .82rem; }
+.aw-sync-steps dd { color: #202c2c; font-size: 1.1rem; font-weight: 800; margin: .15rem 0 0; }
+.aw-sync-audit { overflow-wrap: anywhere; }
+.aw-sync-audit dd { margin-left: 0; margin-bottom: .4rem; }
+.aw-sync-result, .aw-follow-item { border-top: 1px solid #d9ded8; margin-top: .75rem; padding-top: .75rem; }
+.aw-follow-action { overflow-wrap: anywhere; white-space: pre-wrap; }
+.aw-follow-chart { margin: .5rem 0; }
+.aw-follow-chart svg { display: block; max-width: 34rem; width: 100%; }
+.aw-follow-chart svg text { fill: #4b5c56; font: 9px Manrope, sans-serif; }
+.aw-follow-before { fill: #202c2c; }
+.aw-follow-after { fill: #146c60; }
+.aw-follow-marker { stroke: #146c60; stroke-dasharray: 4 3; stroke-width: 1.5; }
+.aw-grade-updates ul { list-style: none; margin: .65rem 0 0; padding: 0; }
+.aw-grade-updates li { border-top: 1px solid #d9ded8; padding: .55rem 0; }
+.aw-grade-updates li > div { min-width: min(100%, 12rem); }
+.aw-grade-updates small { display: block; margin-top: .15rem; }.aw-follow-layout { display: grid; gap: .8rem; }
+@media (min-width: 1100px) {
+  .aw-follow-layout { grid-template-columns: minmax(16rem, .7fr) minmax(0, 1.3fr); align-items: center; }
+  .aw-follow-layout .aw-sync-steps { grid-template-columns: 1fr 1fr; }
+  .aw-follow-layout .aw-sync-steps > div:last-child:nth-child(3) { grid-column: 1 / -1; }
+}
+.aw-sync-blocked {
+  background: #fbf4e6;
+  border: 1px solid #e9d3a8;
+  border-radius: .65rem;
+  color: #573b13;
+  margin-top: .6rem;
+  padding: .75rem .9rem;
+}
+.aw-sync-blocked p { margin-bottom: 0; }

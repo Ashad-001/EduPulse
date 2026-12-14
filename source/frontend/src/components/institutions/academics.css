@@ -1,0 +1,13 @@
+/* Academic-specific composition reuses Members forms, table and feedback tokens. */
+.ia-controls{display:flex;align-items:end;gap:24px;min-width:0}
+.ia-filter{flex:1}.ia-controls>.im-add{align-self:end}
+.ia-academics .im-field select,.ia-dialog .im-field select{appearance:none;background:#fff url('/assets/app-shell/chevron.svg') no-repeat right 17px center;background-size:11.6px 6.6px;padding-right:44px}
+.ia-academics .im-field :is(input,select):focus-visible{outline:2px solid var(--ed-teal);outline-offset:3px}
+.ia-table th{width:auto!important}.ia-table th:first-child{width:18%!important}
+.ia-table.ia-offerings th:nth-child(2),.ia-table.ia-offerings th:nth-child(4){width:25%!important}
+.ia-table td{font-size:14px;line-height:22px}.ia-table th{font-size:13px}
+.ia-term-name{display:block;font-size:12px;color:var(--ed-muted);margin-top:4px}
+.ia-academics .iw-notice a{text-decoration:underline;color:var(--ed-teal)}
+.ia-dialog .im-caption{line-height:20px}
+@media(max-width:1100px){.ia-table th,.ia-table th:first-child,.ia-table.ia-offerings th:nth-child(2),.ia-table.ia-offerings th:nth-child(4){width:auto!important}}
+@media(max-width:767px){.ia-controls{flex-direction:column;align-items:stretch}.ia-filter{width:100%}.ia-controls>.im-add{align-self:stretch}.ia-dialog{padding-bottom:max(24px,env(safe-area-inset-bottom))}.ia-table td[data-label="Status"]::before{display:block}}

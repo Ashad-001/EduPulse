@@ -1,0 +1,16 @@
+.os-chart{display:grid;grid-template-columns:minmax(7rem,1fr) minmax(4rem,2fr) minmax(3rem,auto);align-items:center;gap:.55rem .65rem;margin:1rem 0;padding:clamp(.85rem,2.5vw,1.3rem);background:#edf4ef;border-radius:12px;color:var(--ed-ink)}
+.os-chart figcaption{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.25rem;font-weight:600;margin-bottom:.4rem}
+.os-chart figcaption span,.os-row strong span,.os-axis{color:var(--ed-muted);font-weight:400;font-size:.75rem}
+.os-axis{grid-column:2;display:flex;justify-content:space-between}
+.os-row{display:contents}
+.os-row>span{grid-column:1}
+.os-row strong{text-align:right;font-variant-numeric:tabular-nums}
+.os-track{height:.55rem;overflow:hidden;border-radius:1rem;background:#d1e2d8}
+.os-track span{display:block;height:100%;background:var(--ed-teal);border-radius:1rem}
+@media(max-width:540px){
+  .os-chart{grid-template-columns:minmax(0,1fr)}
+  .os-axis{grid-column:1}
+  .os-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.4rem}
+  .os-row strong{grid-column:2;grid-row:1}
+  .os-track{grid-column:1/-1}
+}

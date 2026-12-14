@@ -1,0 +1,25 @@
+/* Read-only Course Workspace composes the existing institutional table system. */
+.cw-records{display:flex;flex-direction:column;gap:24px;min-width:0}
+.cw-records h2,.cw-identity h2{font-size:18px;line-height:26px;font-weight:600}
+.cw-identity{display:grid;grid-template-columns:1fr 1fr;gap:32px;border:0}
+.cw-identity>div{display:flex;flex-direction:column;align-items:start;gap:12px;min-width:0;overflow-wrap:anywhere}
+.cw-identity p{color:var(--ed-muted)}
+.cw-refresh,.cw-back{align-self:start}
+.cw-table th,.cw-table th:first-child{width:auto!important}
+.cw-evidence{gap:12px}
+.cw-evidence-list{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.cw-evidence-list button{width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--ed-line,#d6ddd8);border-radius:8px;text-align:left;overflow-wrap:anywhere}
+.cw-evidence-list button[aria-pressed=true]{border-color:#32736a;background:#eaf4ef}
+.cw-evidence-detail{display:grid;gap:14px;min-width:0;overflow-wrap:anywhere}
+.cw-evidence-detail h3{font-size:1rem;font-weight:700}
+.cw-evidence-detail h4{margin:0 0 8px;font-size:.9rem;font-weight:700}
+.cw-evidence-source{padding:12px;border-radius:8px;background:#eef4ef}
+.cw-evidence-source dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:4px 16px;margin:0}
+.cw-evidence-source dt{font-weight:600}
+.cw-evidence-source dd{margin:0}
+.cw-evidence-history{border-top:1px solid var(--ed-line,#d6ddd8);padding-top:12px}
+.cw-evidence-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cw-evidence-confirm{display:grid;gap:8px;margin-top:12px}
+.cw-evidence-confirm label{display:grid;gap:4px}
+.cw-evidence-confirm textarea{width:100%;min-height:64px;padding:8px;border:1px solid var(--ed-line,#d6ddd8);border-radius:6px}
+@media(max-width:767px){.cw-identity{grid-template-columns:1fr;gap:24px}.cw-refresh{width:100%}.cw-back{white-space:normal;text-align:left}.cw-table td[data-label]::before{display:block!important}}

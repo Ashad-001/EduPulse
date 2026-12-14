@@ -1,0 +1,38 @@
+/* Members extends the existing warm institutional shell; no global form overrides. */
+.im-members{display:flex;flex-direction:column;gap:24px;min-width:0}
+.im-add{align-self:start;min-width:240px}
+.im-table-wrap{background:var(--ed-surface);border:1px solid var(--ed-border);border-radius:8px;overflow:hidden}
+.im-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px;line-height:20px;text-align:left}
+.im-table th,.im-table td{padding:16px;vertical-align:middle;overflow-wrap:anywhere;border-bottom:1px solid var(--ed-border)}
+.im-table thead th{font-weight:500;background:#ecefe9;color:var(--ed-muted)}
+.im-table th:first-child{width:18%}.im-table th:nth-child(2){width:18%}.im-table th:nth-child(3){width:12%}.im-table th:nth-child(4){width:16%}.im-table th:nth-child(5){width:21%}.im-table th:last-child{width:15%}
+.im-table .im-username{font-size:16px;line-height:24px;font-weight:600}
+.im-table .ed-button{padding-inline:12px;width:100%;white-space:normal;column-gap:4px}
+.im-table td{color:var(--ed-muted)}
+.im-dates p+p{margin-top:4px!important}.im-table-note{padding:16px;color:var(--ed-muted);font-size:12px}
+.im-mobile-word{display:none}.im-caption{font-size:12px;line-height:18px;color:var(--ed-muted)}
+.im-feedback{padding:16px;background:var(--ed-tint);color:var(--ed-teal);border-radius:8px}
+.im-dialog{width:min(560px,calc(100vw - 32px));max-width:560px;max-height:calc(100dvh - 32px);margin:auto;border:0;border-radius:12px;padding:32px;background:var(--ed-surface);color:var(--ed-ink);font:400 14px/22px EpManrope,sans-serif;overflow:auto;overscroll-behavior:contain}
+.im-dialog::backdrop{background:rgb(32 44 44 / .38)}
+.im-dialog[open]{animation:ed-enter 160ms ease-out}
+.im-dialog form{display:flex;flex-direction:column;gap:24px;min-width:0}
+.im-dialog :is(h2,h3,p){margin:0;overflow-wrap:anywhere}
+.im-dialog h2{font-size:24px;line-height:32px;font-weight:600;letter-spacing:-.4px}
+.im-dialog .im-step{color:var(--ed-teal);font-size:12px;line-height:18px}
+.im-match{background:#ecefe9;padding:16px;display:flex;flex-direction:column;gap:8px}
+.im-match>p{color:var(--ed-muted);font-size:12px}.im-match>p:first-child{color:var(--ed-teal)}
+.im-match h3{font-size:24px;line-height:32px;font-weight:600;outline:none}
+.im-field{display:flex;flex-direction:column;gap:8px;min-width:0}
+.im-field label{font-weight:600}
+.im-field :is(input,select){width:100%;min-width:0;min-height:44px;border:1px solid var(--ed-border);border-radius:8px;padding:10px 12px;font:inherit;color:var(--ed-ink);background:#fff}
+.im-field input::placeholder{color:var(--ed-muted);opacity:1}
+.im-dialog :is(input,select,button):focus-visible{outline:2px solid var(--ed-teal);outline-offset:3px}
+.im-field [aria-invalid=true]{border-color:#985330}
+.im-field-error,.im-error{color:#854225;font-size:13px;line-height:20px}
+.im-error{background:#faf0e8;border:1px solid #e4cbb9;border-radius:8px;padding:12px}
+.im-change{align-self:start;min-width:200px}
+.im-dialog-actions{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.im-dialog-actions .ed-button{white-space:normal}
+@media(min-width:768px) and (max-width:1100px){.im-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.im-table,.im-table tbody{display:block}.im-table tr{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:24px;border-bottom:1px solid var(--ed-border)}.im-table th,.im-table td{display:block;border:0;padding:0;width:auto!important}.im-table .im-username{grid-column:1/-1}.im-table td::before{content:attr(data-label);display:block;font-size:11px;color:var(--ed-muted);margin-bottom:8px}.im-table tr:last-child{border-bottom:0}}
+@media(max-width:767px){.im-add{width:100%;min-width:0}.im-table-wrap{background:none;border:0;border-radius:0;overflow:visible}.im-table,.im-table tbody{display:block}.im-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.im-table tr{display:flex;flex-direction:column;gap:16px;background:#fff;padding:24px;margin-bottom:24px}.im-table th,.im-table td{display:block;width:auto!important;padding:0;border:0}.im-table td::before{content:attr(data-label);display:block;color:var(--ed-muted);font-size:12px;margin-bottom:8px}.im-table td[data-label="Action"]::before,.im-table td[data-label="Status"]::before,.im-table td[data-label="Institutional role"]::before{display:none}.im-table :is(.iw-role,.iw-status){display:block}.im-table-note{padding:0}.im-mobile-word{display:inline}.im-dialog{padding:24px;width:calc(100vw - 24px);max-height:calc(100dvh - 24px)}.im-dialog form{gap:24px}.im-dialog-actions{gap:12px}.im-dialog-actions .ed-button{padding-inline:8px}.im-match h3{font-size:22px}.im-change{width:100%;min-width:0}}
+@media(prefers-reduced-motion:reduce){.im-dialog[open]{animation:none!important}.im-members *,.im-dialog *{transition:none!important}}

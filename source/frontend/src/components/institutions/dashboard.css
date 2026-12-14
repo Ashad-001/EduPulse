@@ -1,0 +1,28 @@
+.id-dashboard { display: grid; gap: 32px; min-width: 0; overflow-wrap: anywhere; }
+.id-hero { padding: clamp(20px, 4vw, 40px); border-radius: 8px; background: var(--ed-tint); border-inline-start: 3px solid var(--ed-teal); }
+.id-hero .iw-eyebrow, .id-course-label, .id-count, .id-roster { color: var(--ed-teal); }
+.id-section, .id-operations { display: grid; gap: 16px; min-width: 0; }
+.id-section-heading, .id-course-label { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.id-section h2 { font-size: clamp(20px, 2vw, 24px); line-height: 1.35; font-weight: 600; }
+.id-dashboard h3 { margin: 0; font-size: 18px; line-height: 26px; }
+.id-muted, .id-operation p { color: var(--ed-muted); }
+.id-courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 16px; list-style: none; margin: 0; padding: 0; }
+.id-course { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.id-course-label { font-size: 13px; }
+.id-course .ed-button { margin-top: auto; align-self: flex-start; }
+.id-teacher .id-courses { grid-template-columns: 1fr; }
+.id-teacher .id-course { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+.id-teacher .id-course-label { grid-column: 1 / -1; justify-content: start; }
+.id-teacher .id-course .ed-button { grid-column: 1 / -1; justify-self: end; }
+.id-roster { font-weight: 600; }
+.id-operation { display: grid; grid-template-columns: 4rem minmax(0, 1fr) auto; align-items: center; gap: 20px; }
+.id-count { font-size: 32px; font-variant-numeric: tabular-nums; }
+.id-dashboard .ed-button { white-space: normal; text-align: center; }
+@media (max-width: 640px) {
+  .id-dashboard { gap: 24px; }
+  .id-hero h1 { font-size: clamp(24px, 7vw, 28px); line-height: 1.3; }
+  .id-operation { grid-template-columns: 2.75rem minmax(0, 1fr); gap: 12px; }
+  .id-operation .ed-button { grid-column: 1 / -1; justify-self: start; }
+  .id-teacher .id-course { grid-template-columns: 1fr; }
+  .id-teacher .id-course .ed-button { justify-self: start; }
+}

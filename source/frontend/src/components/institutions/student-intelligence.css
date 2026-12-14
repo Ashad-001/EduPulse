@@ -1,0 +1,97 @@
+.si-tabs {
+  margin-block: 0.25rem 0.75rem;
+}
+
+.si-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(11rem, 100%), 1fr));
+  gap: 0.75rem;
+}
+
+.si-summary > div {
+  display: grid;
+  align-content: start;
+  gap: 0.4rem;
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid #dce6e1;
+  border-radius: 0.85rem;
+  background: #f7faf7;
+}
+
+.si-summary strong {
+  font-size: 1.1rem;
+  overflow-wrap: anywhere;
+}
+
+.si-summary small,
+.si-summary span,
+.si-timeline small,
+.si-series small {
+  color: #485d57;
+}
+
+.si-provenance {
+  margin-block-start: 0.45rem;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+.si-control {
+  display: grid;
+  gap: 0.4rem;
+  max-width: 18rem;
+  margin-block: 0.75rem;
+}
+
+.si-control select {
+  min-height: 2.75rem;
+  padding-inline: 0.65rem;
+  border-radius: 0.5rem;
+  border: 1px solid #83948f;
+  color: #182d29;
+  background: #fff;
+  font: inherit;
+}
+
+.si-tabs a:focus-visible,
+.si-panel :is(summary, select, input, a):focus-visible {
+  outline: 2px solid #176b60;
+  outline-offset: 2px;
+}
+
+.si-series { margin-inline: 0; }
+.si-series figcaption { font-weight: 750; }
+.si-series ol,
+.si-timeline { list-style: none; padding: 0; }
+
+.si-series li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(2rem, 1.3fr) 3.5rem;
+  align-items: center;
+  gap: 0.5rem;
+  padding-block: 0.6rem;
+}
+
+.si-bar { height: 0.65rem; background: #e4ece8; border-radius: 2rem; }
+.si-bar span { display: block; height: 100%; background: #217365; border-radius: inherit; }
+.si-series small,
+.si-timeline small { display: block; }
+.si-distribution { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.si-distribution div { padding: 0.5rem 0.75rem; background: #f1f6f3; border-radius: 0.5rem; }
+.si-distribution dd { margin-inline-start: 0; font-weight: 750; }
+
+.si-timeline li {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 2fr) minmax(0, 1fr);
+  gap: 0.5rem 1rem;
+  border-block-start: 1px solid #dce6e1;
+  padding-block: 0.75rem;
+}
+
+.si-event-kind { color: #345d55; font-size: 0.85rem; font-weight: 700; }
+.si-timeline li[data-kind="source"] .si-event-kind { color: #735526; }
+
+@media (max-width: 640px) {
+  .si-timeline li { grid-template-columns: minmax(0, 1fr); }
+}
